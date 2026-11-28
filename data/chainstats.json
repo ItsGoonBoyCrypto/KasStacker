@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:38:46.540Z",
+  "generatedAt": "2026-11-28T14:46:55.355Z",
   "source": "https://kascov.io/data/mainnet/templates.json",
   "totals": {
     "covenantsCreated": 190900,
@@ -14,54 +14,54 @@
     "bucketSeconds": 86400,
     "points": [
       {
-        "t": 1795012607397,
+        "t": 1795013101393,
         "events": 40
       },
       {
-        "t": 1795099007397,
+        "t": 1795099501393,
         "events": 126
       },
       {
-        "t": 1795185407397,
+        "t": 1795185901393,
         "events": 41
       },
       {
-        "t": 1795271807397,
+        "t": 1795272301393,
         "events": 31
       },
       {
-        "t": 1795358207397,
+        "t": 1795358701393,
         "events": 26
       },
       {
-        "t": 1795444607397,
+        "t": 1795445101393,
         "events": 48
       },
       {
-        "t": 1795531007397,
+        "t": 1795531501393,
         "events": 32
       },
       {
-        "t": 1795617407397,
+        "t": 1795617901393,
         "events": 8
       },
       {
-        "t": 1795703807397,
+        "t": 1795704301393,
         "events": 52
       },
       {
-        "t": 1795790207397,
+        "t": 1795790701393,
         "events": 202
       },
       {
-        "t": 1795876607397,
+        "t": 1795877101393,
         "events": 11
       }
     ]
   },
   "kascov": {
     "source": "https://kascov.io/data/mainnet/templates.json",
-    "generatedAtMs": 1795876651924,
+    "generatedAtMs": 1795877011928,
     "templates": {
       "kaswareVaults": {
         "covenants": 185001,
