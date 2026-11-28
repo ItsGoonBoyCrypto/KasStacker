@@ -1,67 +1,63 @@
 {
-  "generatedAt": "2026-11-28T14:46:55.355Z",
+  "generatedAt": "2026-11-28T16:38:14.405Z",
   "source": "https://kascov.io/data/mainnet/templates.json",
   "totals": {
     "covenantsCreated": 190900,
-    "liveStates": 24517
+    "liveStates": 24519
   },
   "tokens": {
     "indexed": 542,
     "kcc20TemplateTokens": 147
   },
   "series": {
-    "range": "11d",
+    "range": "10d",
     "bucketSeconds": 86400,
     "points": [
       {
-        "t": 1795013101393,
-        "events": 40
-      },
-      {
-        "t": 1795099501393,
+        "t": 1795019701341,
         "events": 126
       },
       {
-        "t": 1795185901393,
+        "t": 1795106101341,
         "events": 41
       },
       {
-        "t": 1795272301393,
+        "t": 1795192501341,
         "events": 31
       },
       {
-        "t": 1795358701393,
+        "t": 1795278901341,
         "events": 26
       },
       {
-        "t": 1795445101393,
+        "t": 1795365301341,
         "events": 48
       },
       {
-        "t": 1795531501393,
+        "t": 1795451701341,
         "events": 32
       },
       {
-        "t": 1795617901393,
+        "t": 1795538101341,
         "events": 8
       },
       {
-        "t": 1795704301393,
+        "t": 1795624501341,
         "events": 52
       },
       {
-        "t": 1795790701393,
+        "t": 1795710901341,
         "events": 202
       },
       {
-        "t": 1795877101393,
-        "events": 11
+        "t": 1795797301341,
+        "events": 16
       }
     ]
   },
   "kascov": {
     "source": "https://kascov.io/data/mainnet/templates.json",
-    "generatedAtMs": 1795877011928,
+    "generatedAtMs": 1795883852500,
     "templates": {
       "kaswareVaults": {
         "covenants": 185001,
@@ -73,7 +69,7 @@
       },
       "reviewedKcc20": {
         "covenants": 396,
-        "liveStates": 6658
+        "liveStates": 6660
       },
       "p2shCommitment": {
         "covenants": 5137,
@@ -84,7 +80,7 @@
         "liveStates": 0
       },
       "totalCovenants": 190900,
-      "totalLiveStates": 24517
+      "totalLiveStates": 24519
     }
   }
 }
