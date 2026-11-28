@@ -1,0 +1,180 @@
+---
+import Base from '@layouts/Base.astro';
+import dir from '@data/directory.json';
+
+type Entry = {
+  name: string; status: string | null; fit: string | null; category: string | null;
+  github: string | null; x: string | null; website: string | null;
+  lastVerified: string | null; desc: string; board?: string; note?: string; source?: string;
+};
+const entries = dir.entries as Entry[];
+
+// Category order = size, largest first; stable for same size.
+const byCat = new Map<string, Entry[]>();
+for (const e of entries) {
+  const c = e.category ?? 'Other';
+  if (!byCat.has(c)) byCat.set(c, []);
+  byCat.get(c)!.push(e);
+}
+const cats = [...byCat.entries()].sort((a, b) => b[1].length - a[1].length);
+const statuses = ['Live', 'Testnet', 'In development', 'Announced'];
+const counts = Object.fromEntries(statuses.map((s) => [s, entries.filter((e) => e.status === s).length]));
+const newCount = entries.filter((e) => e.source === 'thread-new').length;
+---
+<Base
+  title="Builders directory — KasStacker"
+  description="The full list of who is building on Kaspa L1 covenants and KCC-20 — every stage, mainnet and testnet, community-compiled and dated. Sightings, not endorsements."
+>
+  <div class="wrap">
+    <header class="head">
+      <p class="eyebrow">Directory</p>
+      <h1>Everyone building on covenants.</h1>
+      <p class="lede">
+        {entries.length} teams and projects on Kaspa L1 covenants and KCC-20 — every stage, mainnet
+        and testnet, {newCount} added in the latest sweep. This is the wide net: the
+        <a href="/ecosystem">ecosystem board</a> is the narrow one, where every card shows the checks
+        this site ran itself.
+      </p>
+      <p class="prov panel">
+        <b>Where this list comes from:</b> {dir.provenance.roundup} {dir.provenance.caveat}
+      </p>
+      <p class="tally">
+        {statuses.map((s) => <span class={`tl tl-${s.replace(/\s/g, '')}`}><b>{counts[s]}</b> {s.toLowerCase()}</span>)}
+      </p>
+    </header>
+
+    <div class="controls">
+      <input id="dir-q" type="search" placeholder="Filter by name or description…" aria-label="Filter the directory" />
+      <select id="dir-s" aria-label="Filter by status">
+        <option value="">All statuses</option>
+        {statuses.map((s) => <option value={s}>{s}</option>)}
+      </select>
+    </div>
+
+    {cats.map(([cat, items]) => (
+      <section class="dir-cat" data-cat={cat}>
+        <h2 class="cat-t">{cat} <span class="cat-n">{items.length}</span></h2>
+        <div class="rows">
+          {items.map((e) => (
+            <article class="row" data-status={e.status ?? ''} data-text={`${e.name} ${e.desc}`.toLowerCase()}>
+              <div class="r-head">
+                <h3 class="r-name">{e.name}</h3>
+                {e.source === 'thread-new' && <span class="r-new">NEW</span>}
+                <span class={`r-status rs-${(e.status ?? 'unknown').replace(/\s/g, '')}`}>{e.status ?? 'unknown'}</span>
+                {e.fit === 'Adjacent' && <span class="r-fit">adjacent</span>}
+                {e.board === 'listed' && <a class="r-board" href="/ecosystem">✓ on the verified board</a>}
+                {e.board === 'review' && <a class="r-board r-rev" href="/ecosystem">under review</a>}
+              </div>
+              <p class="r-desc">{e.desc}</p>
+              {e.note && <p class="r-note">{e.note}</p>}
+              <p class="r-meta">
+                {e.website && <a href={e.website} rel="noopener">website</a>}
+                {e.github && <a href={e.github} rel="noopener">github</a>}
+                {e.x && <a href={e.x} rel="noopener">x</a>}
+                {e.lastVerified && <span class="r-date">as reported {e.lastVerified}</span>}
+              </p>
+            </article>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    <p class="empty" id="dir-empty" hidden>Nothing matches that filter.</p>
+
+    <section class="policy panel">
+      <h2>Directory vs. verified board</h2>
+      <p>
+        A row here means the project was publicly sighted building on covenants or KCC-20 at the date
+        shown — nothing more. "Live", "testnet" and the rest are the projects' own public statuses at
+        that date, not this site's judgement. When a project passes the
+        <a href="https://github.com/ItsGoonBoyCrypto/KasStacker/blob/main/LISTING_CHECKLIST.md" rel="noopener">listing checklist</a>
+        (compiled in CI, proven on chain, source public), it graduates to the
+        <a href="/ecosystem">ecosystem board</a> and the row links there. Missing from the list?
+        Suggest an entry via <a href="https://github.com/ItsGoonBoyCrypto/KasStacker" rel="noopener">the site repo</a> —
+        no paid placement, ever.
+      </p>
+    </section>
+  </div>
+</Base>
+
+<script>
+  const q = document.getElementById('dir-q') as HTMLInputElement;
+  const s = document.getElementById('dir-s') as HTMLSelectElement;
+  const rows = [...document.querySelectorAll<HTMLElement>('.row')];
+  const cats = [...document.querySelectorAll<HTMLElement>('.dir-cat')];
+  const empty = document.getElementById('dir-empty')!;
+  const apply = () => {
+    const needle = q.value.trim().toLowerCase();
+    const st = s.value;
+    let any = false;
+    for (const r of rows) {
+      const ok = (!st || r.dataset.status === st) && (!needle || (r.dataset.text ?? '').includes(needle));
+      r.hidden = !ok;
+      if (ok) any = true;
+    }
+    for (const c of cats) c.hidden = ![...c.querySelectorAll<HTMLElement>('.row')].some((r) => !r.hidden);
+    empty.hidden = any;
+  };
+  q.addEventListener('input', apply);
+  s.addEventListener('change', apply);
+</script>
+
+<style>
+  .head { padding: 56px 0 24px; }
+  .head h1 { font-size: clamp(1.8rem, 4.5vw, 2.5rem); font-weight: 800; letter-spacing: -0.01em; margin: 8px 0 14px; }
+  .lede { color: var(--muted); font-size: 1.05rem; max-width: 68ch; }
+  .prov { margin: 18px 0 0; padding: 14px 18px; color: var(--muted); font-size: 0.9rem; max-width: 80ch; }
+  .prov b { color: var(--text); }
+  .tally { display: flex; gap: 14px; flex-wrap: wrap; margin: 16px 0 0; font-size: 0.9rem; color: var(--muted); }
+  .tl b { font-family: 'Sora', sans-serif; color: var(--teal); }
+  .controls { display: flex; gap: 10px; flex-wrap: wrap; margin: 10px 0 26px; }
+  .controls input, .controls select {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    padding: 9px 13px;
+    font: inherit;
+    font-size: 0.92rem;
+  }
+  .controls input { flex: 1; min-width: 220px; }
+  .controls input:focus, .controls select:focus { outline: none; border-color: var(--teal); }
+  .dir-cat { margin: 0 0 34px; }
+  .cat-t { font-size: 1.15rem; margin: 0 0 12px; }
+  .cat-n { color: var(--faint); font-weight: 600; font-size: 0.85rem; margin-left: 6px; }
+  .rows { display: grid; gap: 10px; }
+  .row {
+    background: var(--surface);
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    padding: 14px 18px;
+  }
+  .r-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .r-name { font-size: 1rem; margin: 0; font-family: 'Sora', sans-serif; }
+  .r-new {
+    font-family: 'Sora', sans-serif; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.1em;
+    color: var(--bg); background: var(--teal); border-radius: 4px; padding: 2px 6px;
+  }
+  .r-status, .r-fit {
+    font-family: 'Sora', sans-serif; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em;
+    text-transform: uppercase; border-radius: 999px; padding: 2px 10px; border: 1px solid;
+  }
+  .rs-Live { color: var(--m-audited); border-color: var(--m-audited); }
+  .rs-Testnet { color: var(--m-testnet); border-color: var(--m-testnet); }
+  .rs-Indevelopment { color: var(--m-draft, var(--muted)); border-color: var(--border); }
+  .rs-Announced { color: var(--faint); border-color: var(--border); }
+  .r-fit { color: var(--faint); border-color: var(--border); }
+  .r-board { font-size: 0.74rem; font-weight: 600; color: var(--teal); margin-left: auto; }
+  .r-rev { color: var(--m-testnet); }
+  .r-desc { color: var(--muted); font-size: 0.9rem; margin: 8px 0 0; max-width: 90ch; }
+  .r-note { color: var(--teal); font-size: 0.82rem; margin: 6px 0 0; }
+  .r-meta { display: flex; gap: 14px; flex-wrap: wrap; margin: 8px 0 0; font-size: 0.8rem; }
+  .r-date { color: var(--faint); margin-left: auto; }
+  .empty { color: var(--muted); padding: 20px 0; }
+  .policy { margin: 10px 0 40px; padding: 20px 24px; }
+  .policy h2 { font-size: 1.05rem; margin: 0 0 10px; }
+  .policy p { color: var(--muted); font-size: 0.9rem; margin: 0; max-width: 85ch; }
+  @media (max-width: 640px) {
+    .r-board, .r-date { margin-left: 0; }
+  }
+</style>
