@@ -1,19 +1,67 @@
 {
-  "generatedAt": "2026-11-07T05:28:10.214Z",
-  "source": "https://kcc20.info/v1/stats",
+  "generatedAt": "2026-11-28T14:38:46.540Z",
+  "source": "https://kascov.io/data/mainnet/templates.json",
   "totals": {
-    "covenantsCreated": 189591,
-    "transitions": 99781,
-    "burns": 187666,
-    "alive": 1925
+    "covenantsCreated": 190900,
+    "liveStates": 24517
   },
   "tokens": {
-    "live": 121,
-    "total": 316
+    "indexed": 542,
+    "kcc20TemplateTokens": 147
+  },
+  "series": {
+    "range": "11d",
+    "bucketSeconds": 86400,
+    "points": [
+      {
+        "t": 1795012607397,
+        "events": 40
+      },
+      {
+        "t": 1795099007397,
+        "events": 126
+      },
+      {
+        "t": 1795185407397,
+        "events": 41
+      },
+      {
+        "t": 1795271807397,
+        "events": 31
+      },
+      {
+        "t": 1795358207397,
+        "events": 26
+      },
+      {
+        "t": 1795444607397,
+        "events": 48
+      },
+      {
+        "t": 1795531007397,
+        "events": 32
+      },
+      {
+        "t": 1795617407397,
+        "events": 8
+      },
+      {
+        "t": 1795703807397,
+        "events": 52
+      },
+      {
+        "t": 1795790207397,
+        "events": 202
+      },
+      {
+        "t": 1795876607397,
+        "events": 11
+      }
+    ]
   },
   "kascov": {
     "source": "https://kascov.io/data/mainnet/templates.json",
-    "generatedAtMs": 1794029063181,
+    "generatedAtMs": 1795876651924,
     "templates": {
       "kaswareVaults": {
         "covenants": 185001,
@@ -21,175 +69,22 @@
       },
       "kcc20": {
         "covenants": 147,
-        "liveStates": 3491,
-        "statesEver": 49680
+        "liveStates": 3639
+      },
+      "reviewedKcc20": {
+        "covenants": 396,
+        "liveStates": 6658
       },
       "p2shCommitment": {
-        "covenants": 3921,
-        "liveStates": 12780
+        "covenants": 5137,
+        "liveStates": 14007
       },
       "silverscriptEscrow": {
         "covenants": 4,
         "liveStates": 0
       },
-      "totalCovenants": 189591,
-      "totalLiveStates": 21493
+      "totalCovenants": 190900,
+      "totalLiveStates": 24517
     }
-  },
-  "series": {
-    "range": "30d",
-    "bucketSeconds": 86400,
-    "points": [
-      {
-        "t": 1791437257892,
-        "events": 325,
-        "actions": 40
-      },
-      {
-        "t": 1791523657892,
-        "events": 264,
-        "actions": 51
-      },
-      {
-        "t": 1791610057892,
-        "events": 261,
-        "actions": 26
-      },
-      {
-        "t": 1791696457892,
-        "events": 306,
-        "actions": 43
-      },
-      {
-        "t": 1791782857892,
-        "events": 249,
-        "actions": 32
-      },
-      {
-        "t": 1791869257892,
-        "events": 203,
-        "actions": 26
-      },
-      {
-        "t": 1791955657892,
-        "events": 318,
-        "actions": 23
-      },
-      {
-        "t": 1792042057892,
-        "events": 301,
-        "actions": 27
-      },
-      {
-        "t": 1792128457892,
-        "events": 510,
-        "actions": 46
-      },
-      {
-        "t": 1792214857892,
-        "events": 237,
-        "actions": 56
-      },
-      {
-        "t": 1792301257892,
-        "events": 211,
-        "actions": 32
-      },
-      {
-        "t": 1792387657892,
-        "events": 123,
-        "actions": 30
-      },
-      {
-        "t": 1792474057892,
-        "events": 195,
-        "actions": 26
-      },
-      {
-        "t": 1792560457892,
-        "events": 2901,
-        "actions": 151
-      },
-      {
-        "t": 1792646857892,
-        "events": 2699,
-        "actions": 134
-      },
-      {
-        "t": 1792733257892,
-        "events": 4289,
-        "actions": 40
-      },
-      {
-        "t": 1792819657892,
-        "events": 1775,
-        "actions": 60
-      },
-      {
-        "t": 1792906057892,
-        "events": 1147,
-        "actions": 77
-      },
-      {
-        "t": 1792992457892,
-        "events": 1376,
-        "actions": 23
-      },
-      {
-        "t": 1793078857892,
-        "events": 844,
-        "actions": 57
-      },
-      {
-        "t": 1793165257892,
-        "events": 933,
-        "actions": 48
-      },
-      {
-        "t": 1793251657892,
-        "events": 1104,
-        "actions": 78
-      },
-      {
-        "t": 1793338057892,
-        "events": 1249,
-        "actions": 63
-      },
-      {
-        "t": 1793424457892,
-        "events": 798,
-        "actions": 50
-      },
-      {
-        "t": 1793510857892,
-        "events": 721,
-        "actions": 43
-      },
-      {
-        "t": 1793597257892,
-        "events": 654,
-        "actions": 43
-      },
-      {
-        "t": 1793683657892,
-        "events": 835,
-        "actions": 35
-      },
-      {
-        "t": 1793770057892,
-        "events": 2547,
-        "actions": 23
-      },
-      {
-        "t": 1793856457892,
-        "events": 1522,
-        "actions": 27
-      },
-      {
-        "t": 1793942857892,
-        "events": 1278,
-        "actions": 31
-      }
-    ]
   }
 }

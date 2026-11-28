@@ -1,6 +1,6 @@
 ---
 // The homepage odometer: total covenants on mainnet + yesterday's activity,
-// from the same daily kcc20.info snapshot that powers the status page.
+// from the same kascov snapshot that powers the status page.
 // Build-time data only — nothing is fetched in the visitor's browser.
 import stats from '@data/chainstats.json';
 
@@ -8,10 +8,10 @@ import stats from '@data/chainstats.json';
 interface Props { labels?: Record<string, string> }
 const L = {
   allTime: 'covenants created on Kaspa mainnet (all time)',
-  alive: 'alive right now',
-  transitions: 'state transitions (all time)',
+  alive: 'live covenant states',
+  transitions: 'KCC-20 tokens indexed',
   yesterday: '{n} covenant events yesterday',
-  src: 'from kcc20.info + kascov.io · refreshed every 4 hours',
+  src: 'from kascov.io · refreshed every 4 hours',
   breakdown: 'What the {k}k actually is:',
   live: 'live',
   liveStates: 'live states',
@@ -20,8 +20,8 @@ const L = {
 };
 
 const total = stats.totals.covenantsCreated;
-const alive = stats.totals.alive;
-const transitions = stats.totals.transitions;
+const liveStates = stats.totals.liveStates;
+const tokensIndexed = stats.tokens.indexed;
 const tpl = stats.kascov?.templates;
 const pts = stats.series.points;
 // The final bucket is the partial current day — the one before it is the
@@ -30,7 +30,7 @@ const yesterday = pts.length >= 2 ? pts[pts.length - 2].events : null;
 const updated = stats.generatedAt.slice(0, 10);
 const fmt = (n: number | null) => (n === null ? '—' : n.toLocaleString('en-US'));
 
-// Sparkline over the 30d event series (build-time SVG, no JS needed).
+// Sparkline over the recent daily event series (build-time SVG, no JS needed).
 const W = 220;
 const H = 44;
 const max = Math.max(...pts.map((p) => p.events), 1);
@@ -45,11 +45,11 @@ const line = pts
       <span class="p-label">{L.allTime}</span>
     </div>
     <div class="p-stat">
-      <span class="p-num2">{fmt(alive)}</span>
+      <span class="p-num2">{fmt(liveStates)}</span>
       <span class="p-label">{L.alive}</span>
     </div>
     <div class="p-stat">
-      <span class="p-num2">{fmt(transitions)}</span>
+      <span class="p-num2">{fmt(tokensIndexed)}</span>
       <span class="p-label">{L.transitions}</span>
     </div>
     <div class="p-side">
@@ -66,7 +66,7 @@ const line = pts
     <p class="p-break">
       <b>{L.breakdown.replace('{k}', String(Math.round(total / 1000)))}</b>{' '}
       KasWare vaults {fmt(tpl.kaswareVaults.covenants)} ({fmt(tpl.kaswareVaults.liveStates)} {L.live}) ·
-      KCC-20 {fmt(tpl.kcc20?.covenants)} {L.tokens} ({fmt(tpl.kcc20?.liveStates)} {L.liveStates}) ·
+      KCC-20 {fmt((tpl.kcc20?.covenants ?? 0) + (tpl.reviewedKcc20?.covenants ?? 0))} {L.tokens} ({fmt((tpl.kcc20?.liveStates ?? 0) + (tpl.reviewedKcc20?.liveStates ?? 0))} {L.liveStates}) ·
       P2SH commitment {fmt(tpl.p2shCommitment?.covenants)} ({fmt(tpl.p2shCommitment?.liveStates)} {L.live}) ·
       Silverscript escrow {fmt(tpl.silverscriptEscrow?.covenants)} ({fmt(tpl.silverscriptEscrow?.liveStates)} {L.live})
     </p>

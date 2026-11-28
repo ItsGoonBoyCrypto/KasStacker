@@ -1,33 +1,5 @@
 {
-  "generatedAt": "2026-11-07T05:28:09.542Z",
-  "source": "https://kcc20.info/v1/kcc/activity",
-  "items": [
-    {
-      "txId": "ba950e139a9cfabb06a1f2e87be049b7dea13fdd372d25312bfc332c76440b14",
-      "kind": "buy",
-      "ticker": "KRON",
-      "name": "Kron Token",
-      "amount": "1708867",
-      "decimals": 0,
-      "timestamp": 1794028555636
-    },
-    {
-      "txId": "4cf1ab3deacd0698de8b17265781989563f025c1573a203d2e0fe007c57ec8c2",
-      "kind": "buy",
-      "ticker": "IFWEN",
-      "name": "NOT IF BUT WEN",
-      "amount": "1064121",
-      "decimals": 0,
-      "timestamp": 1794010806736
-    },
-    {
-      "txId": "78375ffd164759fe01655498abc8441c4eb31874240d33077c1cdba8d2db26f6",
-      "kind": "buy",
-      "ticker": "KASCOV",
-      "name": "kascov",
-      "amount": "95",
-      "decimals": 0,
-      "timestamp": 1793994275887
-    }
-  ]
+  "generatedAt": "2026-11-28T14:38:46.678Z",
+  "source": "none — kcc20.info activity API dark since 2026-11; awaiting a per-transaction replacement feed",
+  "items": []
 }

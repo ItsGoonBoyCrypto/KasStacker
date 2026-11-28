@@ -30,10 +30,10 @@
     "ctaStack": "Verken de stack →",
     "pulse": {
       "allTime": "covenants aangemaakt op Kaspa mainnet (totaal)",
-      "alive": "op dit moment actief",
-      "transitions": "state-transities (totaal)",
+      "alive": "actieve covenant-states",
+      "transitions": "geïndexeerde KCC-20-tokens",
       "yesterday": "{n} covenant-events gisteren",
-      "src": "van kcc20.info + kascov.io · elke 4 uur ververst",
+      "src": "van kascov.io · elke 4 uur ververst",
       "breakdown": "Wat die {k}k eigenlijk is:",
       "live": "live",
       "liveStates": "live states",

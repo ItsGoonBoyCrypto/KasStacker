@@ -26,12 +26,12 @@ const facts: [string, string | null][] = [
   ['Since', c.since],
   ['On mainnet', c.mainnet == null ? null : c.mainnet ? 'yes' : 'no'],
 ];
-if (c.id === 'kcc-20' && chainstats.tokens?.live != null) {
+if (c.id === 'kcc-20' && chainstats.tokens?.indexed != null) {
   // Maturity is 'draft' (no tagged spec) — mainnet adoption is a separate,
   // feed-sourced fact. Units differ per indexer, so both are labelled.
   facts.push([
     'Live tokens',
-    `${chainstats.tokens.live} of ${chainstats.tokens.total} tokens (kcc20.info) · ${chainstats.kascov?.templates?.kcc20?.liveStates?.toLocaleString('en-US') ?? '—'} live token states (kascov)`,
+    `${chainstats.tokens.indexed} tokens indexed on mainnet · ${((chainstats.kascov?.templates?.kcc20?.liveStates ?? 0) + (chainstats.kascov?.templates?.reviewedKcc20?.liveStates ?? 0)).toLocaleString('en-US')} live token states (kascov)`,
   ]);
 }
 const links: [string, string | null][] = [

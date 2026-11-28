@@ -488,6 +488,26 @@
           "date": "2026-11-06"
         }
       ]
+    },
+    {
+      "name": "KasForge (PumpForge)",
+      "url": "https://kaspa.pumpforge.tech",
+      "icon": "🏭",
+      "layer": "Covenants · KCC-20",
+      "tagline": "PumpForge’s native Kaspa launchpad",
+      "shows": "Bonding-curve token launches on Kaspa L1 by the PumpForge team — named as a mainnet venue by the kascov indexer’s venue-attribution feed.",
+      "checks": [
+        {
+          "type": "onchain",
+          "date": "2026-11-28",
+          "what": "attributed as a mainnet venue by kascov’s venues feed (program-byte attribution)"
+        },
+        {
+          "type": "homepage",
+          "date": "2026-11-28"
+        }
+      ],
+      "note": "listed, not verified — homepage + indexer attribution only; not to be confused with KForge, a different venue by a different team"
     }
   ],
   "explorers": [
@@ -533,7 +553,7 @@
           "date": "2026-09-12"
         }
       ],
-      "note": "in constant use — the site’s mainnet numbers come from its API, refreshed every 4 hours; community reports point to Kasvio as its successor, and this site’s feed will migrate if it degrades"
+      "note": "its public API went dark in late November 2026 — this site’s chain feed now runs on kascov, exactly the hand-over its card foreshadowed; the site itself may yet return"
     },
     {
       "name": "Kasvio",

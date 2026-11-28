@@ -30,10 +30,10 @@
     "ctaStack": "스택 살펴보기 →",
     "pulse": {
       "allTime": "Kaspa 메인넷에 생성된 커버넌트 (역대 누적)",
-      "alive": "현재 살아 있는 수",
-      "transitions": "상태 전이 (역대 누적)",
+      "alive": "활성 커버넌트 상태",
+      "transitions": "인덱싱된 KCC-20 토큰",
       "yesterday": "어제 발생한 커버넌트 이벤트 {n}건",
-      "src": "kcc20.info + kascov.io 제공 · 4시간마다 갱신",
+      "src": "kascov.io 제공 · 4시간마다 갱신",
       "breakdown": "{k}k의 실제 구성:",
       "live": "라이브",
       "liveStates": "라이브 상태",

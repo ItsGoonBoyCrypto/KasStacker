@@ -21,22 +21,12 @@ const day = (iso: string | null) => (iso ? iso.slice(0, 10) : null);
 // --- chain pulse ---
 const fmt = (n: number | null) => (n == null ? '—' : n.toLocaleString('en-US'));
 const tiles = [
-  { label: 'Covenants created (all time)', value: fmt(chain.totals.covenantsCreated), sub: 'genesis events — mostly completed vault lifecycles' },
-  { label: 'Alive now', value: fmt(chain.totals.alive), sub: 'created minus burned' },
-  { label: 'State transitions (all time)', value: fmt(chain.totals.transitions), sub: 'covenants doing their job' },
-  { label: 'Live KCC-20 tokens', value: fmt(chain.tokens.live), sub: `of ${fmt(chain.tokens.total)} ever (kcc20.info) · ${fmt(chain.kascov?.templates?.kcc20?.liveStates ?? null)} live token states (kascov)` },
+  { label: 'Covenants created (all time)', value: fmt(chain.totals.covenantsCreated), sub: 'instances decoded from program bytes — mostly completed vault lifecycles' },
+  { label: 'Live covenant states', value: fmt(chain.totals.liveStates), sub: 'UTXO states alive right now' },
+  { label: 'KCC-20 tokens indexed', value: fmt(chain.tokens.indexed), sub: 'tokens kascov tracks on mainnet' },
+  { label: 'KasWare vaults (all time)', value: fmt(chain.kascov?.templates?.kaswareVaults?.covenants ?? null), sub: 'the biggest covenant family' },
 ];
 
-// --- indexer agreement (two independent sources, compared daily) ---
-const kv = chain.kascov?.templates;
-const agree = [
-  { metric: 'Covenants created (all time)', a: chain.totals.covenantsCreated, b: kv?.totalCovenants ?? null },
-];
-const withDelta = agree.map((r) => {
-  const delta = r.a != null && r.b != null ? Math.abs(r.a - r.b) : null;
-  const pct = delta != null && r.a ? (delta / r.a) * 100 : null;
-  return { ...r, delta, warn: delta != null && (delta > 200 || (pct ?? 0) > 0.5) };
-});
 const pts = chain.series.points;
 const maxEvents = Math.max(1, ...pts.map((p) => p.events));
 const CW = 720, CH = 120, GAP = 3;
@@ -52,7 +42,7 @@ const totalWindow = pts.reduce((a, p) => a + p.events, 0);
 ---
 <Base
   title="State of the stack — KasStacker"
-  description="Covenant adoption on Kaspa mainnet in numbers — covenants created, transitions, live KCC-20 tokens — plus the health of every repo in the stack."
+  description="Covenant adoption on Kaspa mainnet in numbers — covenants created, live states, KCC-20 tokens indexed — plus the health of every repo in the stack."
 >
   <div class="wrap">
     <header class="head">
@@ -60,8 +50,8 @@ const totalWindow = pts.reduce((a, p) => a + p.events, 0);
       <h1>State of the stack</h1>
       <p class="lede">
         Adoption in numbers, straight from the chain — then the health of every repository.
-        Nothing on this page is typed by hand: chain data refreshes every 4 hours from the keyless
-        <a href="https://kcc20.info" rel="noopener">kcc20.info</a> indexer, repo data from the GitHub API.
+        Nothing on this page is typed by hand: chain data refreshes every 4 hours from the
+        <a href="https://kascov.io" rel="noopener">kascov</a> indexer, repo data from the GitHub API.
       </p>
     </header>
 
@@ -78,9 +68,9 @@ const totalWindow = pts.reduce((a, p) => a + p.events, 0);
 
       <figure class="chart panel">
         <figcaption>
-          <b>Covenant events, last 30 days</b> — {totalWindow.toLocaleString('en-US')} in the window · fetched {chainFetched}
+          <b>Covenant events, last {pts.length} days</b> — {totalWindow.toLocaleString('en-US')} in the window · fetched {chainFetched}
         </figcaption>
-        <svg viewBox={`0 0 ${CW} ${CH + 24}`} role="img" aria-label={`Daily covenant events on Kaspa mainnet over the last 30 days, peaking at ${maxEvents} in a day.`}>
+        <svg viewBox={`0 0 ${CW} ${CH + 24}`} role="img" aria-label={`Daily covenant events on Kaspa mainnet over the last ${pts.length} days, peaking at ${maxEvents} in a day.`}>
           {bars.map((b) => (
             <rect x={b.x} y={CH - b.h} width={bw} height={b.h} rx="2" class="bar">
               <title>{b.date}: {b.events} events</title>
@@ -96,32 +86,13 @@ const totalWindow = pts.reduce((a, p) => a + p.events, 0);
         </svg>
       </figure>
 
-      <div class="agree panel">
-        <p class="agree-t"><b>Indexer agreement</b> — the same numbers from two independent sources, compared daily.</p>
-        <div class="table-scroll">
-          <table class="data">
-            <thead><tr><th>Metric</th><th>kcc20.info</th><th>kascov.io</th><th>Δ</th></tr></thead>
-            <tbody>
-              {withDelta.map((r) => (
-                <tr>
-                  <td>{r.metric}</td>
-                  <td class="num">{fmt(r.a)}</td>
-                  <td class="num">{fmt(r.b)}</td>
-                  <td class={`num ${r.warn ? 'warn' : 'ok'}`}>{r.delta === 0 ? '✓ exact' : fmt(r.delta)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p class="agree-note">
-          Units differ where the indexers count differently: kcc20.info counts <i>tokens</i>
-          ({fmt(chain.tokens.live)} live), kascov counts <i>token states</i>
-          ({fmt(kv?.kcc20?.liveStates ?? null)} live) — both are shown wherever "live KCC-20" appears.
-          What the all-time count actually is (kascov templates): KasWare vaults {fmt(kv?.kaswareVaults?.covenants ?? null)} ·
-          KCC-20 {fmt(kv?.kcc20?.covenants ?? null)} tokens · P2SH commitment {fmt(kv?.p2shCommitment?.covenants ?? null)} ·
-          Silverscript escrow {fmt(kv?.silverscriptEscrow?.covenants ?? null)}.
-        </p>
-      </div>
+      <p class="agree-note panel" style="padding: 14px 18px;">
+        <b>Single-source notice:</b> this page's chain numbers come from the
+        <a href="https://kascov.io" rel="noopener">kascov</a> indexer alone since 2026-11-28 —
+        kcc20.info's public API, the long-standing second source for the daily agreement check,
+        went dark in late November. The two agreed exactly for as long as both ran. A replacement
+        second source will be added when one publishes a feed.
+      </p>
 
       <p class="review-line">
         Last independent review: <a href="https://github.com/STP-KAS/three-x-reviews/blob/main/01-kasstacker.md" rel="noopener">STP-KAS, 15 Sep 2026</a> —

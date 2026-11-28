@@ -30,10 +30,10 @@
     "ctaStack": "Stack'i keşfet →",
     "pulse": {
       "allTime": "Kaspa mainnet'te oluşturulan covenant (tüm zamanlar)",
-      "alive": "şu anda hayatta",
-      "transitions": "durum geçişi (tüm zamanlar)",
+      "alive": "canlı covenant durumları",
+      "transitions": "endekslenen KCC-20 token'ları",
       "yesterday": "dün {n} covenant olayı",
-      "src": "kcc20.info + kascov.io'dan · her 4 saatte bir güncellenir",
+      "src": "kascov.io'dan · her 4 saatte bir güncellenir",
       "breakdown": "Bu {k}k aslında ne:",
       "live": "canlı",
       "liveStates": "canlı durum",

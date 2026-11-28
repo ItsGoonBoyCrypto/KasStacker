@@ -30,10 +30,10 @@
     "ctaStack": "浏览技术栈 →",
     "pulse": {
       "allTime": "Kaspa 主网累计创建的契约数（历史总量）",
-      "alive": "当前存活",
-      "transitions": "状态转换（历史总量）",
+      "alive": "活跃契约状态",
+      "transitions": "已索引的 KCC-20 代币",
       "yesterday": "昨日 {n} 次契约事件",
-      "src": "来自 kcc20.info + kascov.io · 每 4 小时刷新",
+      "src": "来自 kascov.io · 每 4 小时刷新",
       "breakdown": "这 {k}k 究竟包括什么：",
       "live": "存活",
       "liveStates": "存活状态",

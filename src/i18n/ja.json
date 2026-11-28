@@ -30,10 +30,10 @@
     "ctaStack": "スタックを見る →",
     "pulse": {
       "allTime": "Kaspaメインネット上で作成されたコベナント（累計）",
-      "alive": "現在アクティブ",
-      "transitions": "状態遷移（累計）",
+      "alive": "アクティブなコベナント状態",
+      "transitions": "インデックス済み KCC-20 トークン",
       "yesterday": "昨日のコベナントイベント {n} 件",
-      "src": "kcc20.info + kascov.io より · 4時間ごとに更新",
+      "src": "kascov.io より · 4時間ごとに更新",
       "breakdown": "この{k}kの内訳:",
       "live": "アクティブ",
       "liveStates": "アクティブな状態",

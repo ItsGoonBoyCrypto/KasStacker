@@ -30,10 +30,10 @@
     "ctaStack": "Jelajahi stack →",
     "pulse": {
       "allTime": "covenant dibuat di mainnet Kaspa (sepanjang masa)",
-      "alive": "aktif saat ini",
-      "transitions": "transisi state (sepanjang masa)",
+      "alive": "state covenant aktif",
+      "transitions": "token KCC-20 terindeks",
       "yesterday": "{n} peristiwa covenant kemarin",
-      "src": "dari kcc20.info + kascov.io · diperbarui setiap 4 jam",
+      "src": "dari kascov.io · diperbarui setiap 4 jam",
       "breakdown": "Apa sebenarnya {k}k itu:",
       "live": "aktif",
       "liveStates": "state aktif",

@@ -30,10 +30,10 @@
     "ctaStack": "Explora el stack →",
     "pulse": {
       "allTime": "covenants creados en la mainnet de Kaspa (histórico)",
-      "alive": "vivos ahora mismo",
-      "transitions": "transiciones de estado (histórico)",
+      "alive": "estados de covenant vivos",
+      "transitions": "tokens KCC-20 indexados",
       "yesterday": "{n} eventos de covenants ayer",
-      "src": "de kcc20.info + kascov.io · actualizado cada 4 horas",
+      "src": "de kascov.io · actualizado cada 4 horas",
       "breakdown": "Qué son realmente los {k}k:",
       "live": "vivos",
       "liveStates": "estados vivos",
