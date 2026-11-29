@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:02:05.424Z",
+  "generatedAt": "2026-11-29T12:57:09.484Z",
   "repos": {
     "kaspanet/rusty-kaspa": {
       "latestTag": "v2.1.0",
@@ -21,7 +21,7 @@
       "latestTag": null,
       "latestTagDate": null,
       "lastCommit": "2026-11-27T12:29:32Z",
-      "openIssues": 1,
+      "openIssues": 3,
       "stars": 28,
       "archived": false
     },
