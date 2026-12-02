@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T14:24:47.502Z",
+  "generatedAt": "2026-12-02T13:35:14.712Z",
   "repos": {
     "kaspanet/rusty-kaspa": {
       "latestTag": "v2.1.0",
       "latestTagDate": "2026-09-22T13:50:54Z",
       "lastCommit": "2026-11-29T20:07:22Z",
-      "openIssues": 224,
+      "openIssues": 228,
       "stars": 881,
       "archived": false
     },
@@ -20,9 +20,9 @@
     "argent-lang/argent": {
       "latestTag": null,
       "latestTagDate": null,
-      "lastCommit": "2026-12-01T13:47:07Z",
+      "lastCommit": "2026-12-02T12:40:15Z",
       "openIssues": 4,
-      "stars": 28,
+      "stars": 29,
       "archived": false
     },
     "kaspanet/kccs": {
