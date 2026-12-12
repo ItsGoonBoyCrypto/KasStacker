@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:58:47.299Z",
+  "generatedAt": "2026-12-12T05:09:24.561Z",
   "items": [
     {
       "label": "KCC-12 — common wallet provider API + PSKB",
@@ -24,7 +24,7 @@
       "note": "new draft: how HD wallets derive and segregate covenant-related keys",
       "url": "https://github.com/kaspanet/kccs/pull/38",
       "status": "open",
-      "updated": "2026-10-21T21:41:08Z",
+      "updated": "2026-12-11T13:02:51Z",
       "reviewComments": 5,
       "commits": 1
     },
