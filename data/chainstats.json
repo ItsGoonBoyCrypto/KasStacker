@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T20:48:22.419Z",
+  "generatedAt": "2026-12-17T04:44:01.854Z",
   "source": "https://kascov.io/data/mainnet/templates.json",
   "totals": {
-    "covenantsCreated": 191475,
-    "liveStates": 25934
+    "covenantsCreated": 191500,
+    "liveStates": 25969
   },
   "tokens": {
     "indexed": 613,
@@ -14,54 +14,54 @@
     "bucketSeconds": 86400,
     "points": [
       {
-        "t": 1796589899382,
-        "events": 14
-      },
-      {
-        "t": 1796676299382,
-        "events": 44
-      },
-      {
-        "t": 1796762699382,
-        "events": 11
-      },
-      {
-        "t": 1796849099382,
-        "events": 327
-      },
-      {
-        "t": 1796935499382,
+        "t": 1796618401658,
         "events": 74
       },
       {
-        "t": 1797021899382,
+        "t": 1796704801658,
         "events": 69
       },
       {
-        "t": 1797108299382,
+        "t": 1796791201658,
         "events": 85
       },
       {
-        "t": 1797194699382,
+        "t": 1796877601658,
         "events": 123
       },
       {
-        "t": 1797281099382,
+        "t": 1796964001658,
         "events": 69
       },
       {
-        "t": 1797367499382,
+        "t": 1797050401658,
         "events": 109
       },
       {
-        "t": 1797453899382,
-        "events": 17
+        "t": 1797136801658,
+        "events": 37
+      },
+      {
+        "t": 1797223201658,
+        "events": 113
+      },
+      {
+        "t": 1797309601658,
+        "events": 103
+      },
+      {
+        "t": 1797396001658,
+        "events": 60
+      },
+      {
+        "t": 1797482401658,
+        "events": 2
       }
     ]
   },
   "kascov": {
     "source": "https://kascov.io/data/mainnet/templates.json",
-    "generatedAtMs": 1797453836297,
+    "generatedAtMs": 1797482465199,
     "templates": {
       "kaswareVaults": {
         "covenants": 185001,
@@ -73,18 +73,18 @@
       },
       "reviewedKcc20": {
         "covenants": 466,
-        "liveStates": 8181
+        "liveStates": 8171
       },
       "p2shCommitment": {
-        "covenants": 5638,
-        "liveStates": 13907
+        "covenants": 5663,
+        "liveStates": 13952
       },
       "silverscriptEscrow": {
         "covenants": 4,
         "liveStates": 0
       },
-      "totalCovenants": 191475,
-      "totalLiveStates": 25934
+      "totalCovenants": 191500,
+      "totalLiveStates": 25969
     }
   }
 }
