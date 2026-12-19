@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:56:30.224Z",
+  "generatedAt": "2026-12-19T09:54:12.860Z",
   "repos": {
     "kaspanet/rusty-kaspa": {
       "latestTag": "v2.3.0",
@@ -10,9 +10,9 @@
       "archived": false
     },
     "kaspanet/silverscript": {
-      "latestTag": "v1.0.2",
-      "latestTagDate": "2026-11-23T21:44:47Z",
-      "lastCommit": "2026-12-17T14:11:02Z",
+      "latestTag": "v1.0.3",
+      "latestTagDate": "2026-12-17T14:11:02Z",
+      "lastCommit": "2026-12-19T05:48:27Z",
       "openIssues": 44,
       "stars": 59,
       "archived": false
