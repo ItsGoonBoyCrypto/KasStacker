@@ -32,7 +32,7 @@
       "allTime": "covenants criados na mainnet da Kaspa (desde o início)",
       "alive": "estados de covenant ativos",
       "transitions": "tokens KCC-20 indexados",
-      "yesterday": "{n} eventos de covenant ontem",
+      "last24h": "{n} eventos de covenant nas últimas 24 horas",
       "src": "de kascov.io · atualizado a cada 4 horas",
       "breakdown": "O que os {k}k realmente são:",
       "live": "ativos",
@@ -130,7 +130,7 @@
       "<strong>Covenant</strong> — uma trava nas moedas que determina como elas podem se mover <em>em seguida</em>. Não é conselho, não é anotação de contador: o consenso rejeita qualquer gasto que a viole.",
       "<strong>Linhagem (KIP-17)</strong> — um covenant consegue provar de onde suas moedas vieram, então as regras podem acompanhar as moedas por muitas transações.",
       "<strong>Covenant ID (KIP-20)</strong> — uma identidade estável para um covenant, para que um contrato possa possuir coisas e ser encontrado de novo.",
-      "<strong>ZK inline (KIP-16)</strong> — checagem de provas zero-knowledge, ativa na mainnet desde 2026-06-30."
+      "<strong>ZK inline (KIP-16)</strong> — checagem de provas zero-knowledge, ativa na mainnet desde 2026-06-30. Desde dezembro de 2026 está obsoleto para novos contratos por questões de segurança."
     ],
     "quote": "Antes da Toccata, a Kaspa era uma caixa registradora muito rápida. Depois da Toccata, é uma caixa registradora que também consegue segurar um depósito em garantia, operar um cofre e emitir tokens — com as regras embutidas na máquina.",
     "next": "Próximo: Conheça a stack →"
@@ -315,7 +315,7 @@
           "minere blocos mais rápido"
         ],
         "correct": 1,
-        "why": "Um covenant pode exigir uma prova zero-knowledge válida antes de as moedas se moverem — ativo na mainnet desde 2026-06-30."
+        "why": "Um covenant pode exigir uma prova zero-knowledge válida antes de as moedas se moverem — ativo na mainnet desde 2026-06-30. Desde dezembro de 2026 está obsoleto para novos contratos por questões de segurança."
       }
     ],
     "meet-the-stack": [

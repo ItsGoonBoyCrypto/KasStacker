@@ -32,7 +32,7 @@
       "allTime": "covenant dibuat di mainnet Kaspa (sepanjang masa)",
       "alive": "state covenant aktif",
       "transitions": "token KCC-20 terindeks",
-      "yesterday": "{n} peristiwa covenant kemarin",
+      "last24h": "{n} peristiwa covenant dalam 24 jam terakhir",
       "src": "dari kascov.io · diperbarui setiap 4 jam",
       "breakdown": "Apa sebenarnya {k}k itu:",
       "live": "aktif",
@@ -130,7 +130,7 @@
       "<strong>Covenant</strong> — kunci pada koin yang menentukan bagaimana koin boleh berpindah <em>berikutnya</em>. Bukan saran, bukan catatan pembukuan: konsensus menolak setiap pembelanjaan yang melanggarnya.",
       "<strong>Lineage (KIP-17)</strong> — sebuah covenant bisa membuktikan asal-usul koinnya, sehingga aturan bisa mengikuti koin melintasi banyak transaksi.",
       "<strong>Covenant ID (KIP-20)</strong> — identitas tetap untuk sebuah covenant, sehingga satu kontrak bisa memiliki aset dan ditemukan kembali.",
-      "<strong>Inline ZK (KIP-16)</strong> — pemeriksaan bukti zero-knowledge, aktif di mainnet sejak 2026-06-30."
+      "<strong>Inline ZK (KIP-16)</strong> — pemeriksaan bukti zero-knowledge, aktif di mainnet sejak 2026-06-30. Sejak Desember 2026 tidak lagi disarankan untuk kontrak baru karena masalah keamanan."
     ],
     "quote": "Sebelum Toccata, Kaspa adalah mesin kasir yang sangat cepat. Setelah Toccata, ia menjadi mesin kasir yang juga bisa memegang escrow, menjalankan vault, dan menerbitkan token — dengan aturan yang tertanam di dalam mesinnya.",
     "next": "Selanjutnya: Kenalan dengan stack-nya →"
@@ -315,7 +315,7 @@
           "menambang blok lebih cepat"
         ],
         "correct": 1,
-        "why": "Sebuah covenant bisa mensyaratkan bukti zero-knowledge yang valid sebelum koin berpindah — aktif di mainnet sejak 2026-06-30."
+        "why": "Sebuah covenant bisa mensyaratkan bukti zero-knowledge yang valid sebelum koin berpindah — aktif di mainnet sejak 2026-06-30. Sejak Desember 2026 tidak lagi disarankan untuk kontrak baru karena masalah keamanan."
       }
     ],
     "meet-the-stack": [

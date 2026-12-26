@@ -32,7 +32,7 @@
       "allTime": "covenants creados en la mainnet de Kaspa (histórico)",
       "alive": "estados de covenant vivos",
       "transitions": "tokens KCC-20 indexados",
-      "yesterday": "{n} eventos de covenants ayer",
+      "last24h": "{n} eventos de covenants en las últimas 24 horas",
       "src": "de kascov.io · actualizado cada 4 horas",
       "breakdown": "Qué son realmente los {k}k:",
       "live": "vivos",
@@ -130,7 +130,7 @@
       "<strong>Covenant</strong> — un candado sobre las monedas que dicta cómo pueden moverse <em>después</em>. No es un consejo ni la nota de un contador: el consenso rechaza cualquier gasto que lo rompa.",
       "<strong>Linaje (KIP-17)</strong> — un covenant puede probar de dónde vienen sus monedas, de modo que las reglas pueden seguir a las monedas a través de muchas transacciones.",
       "<strong>ID de covenant (KIP-20)</strong> — una identidad estable para un covenant, para que un contrato pueda poseer cosas y volver a ser encontrado.",
-      "<strong>ZK integrado (KIP-16)</strong> — comprobación de pruebas de conocimiento cero, en vivo en mainnet desde el 2026-06-30."
+      "<strong>ZK integrado (KIP-16)</strong> — comprobación de pruebas de conocimiento cero, en vivo en mainnet desde el 2026-06-30. Desde diciembre de 2026 está obsoleto para contratos nuevos por motivos de seguridad."
     ],
     "quote": "Antes de Toccata, Kaspa era una caja registradora muy rápida. Después de Toccata, es una caja registradora que también puede custodiar un depósito en garantía, operar una bóveda y emitir tokens — con las reglas integradas en la máquina.",
     "next": "Siguiente: Conoce el stack →"
@@ -315,7 +315,7 @@
           "minar bloques más rápido"
         ],
         "correct": 1,
-        "why": "Un covenant puede exigir una prueba de conocimiento cero válida antes de que las monedas se muevan — en vivo en mainnet desde el 2026-06-30."
+        "why": "Un covenant puede exigir una prueba de conocimiento cero válida antes de que las monedas se muevan — en vivo en mainnet desde el 2026-06-30. Desde diciembre de 2026 está obsoleto para contratos nuevos por motivos de seguridad."
       }
     ],
     "meet-the-stack": [

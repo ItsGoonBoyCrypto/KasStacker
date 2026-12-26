@@ -16,8 +16,7 @@
           "what": "in-browser compiler exercised — the welcome contract compiled to 56 bytes"
         }
       ],
-      "note": "deploy/deposit/withdraw are the site's own claims, not yet independently tested · no public source found · was unreachable on 2026-09-24, back up since · by Kaspero Labs (confirmed on their site)",
-      "isNew": true
+      "note": "deploy/deposit/withdraw are the site's own claims, not yet independently tested · no public source found · was unreachable on 2026-09-24, back up since · by Kaspero Labs (confirmed on their site)"
     },
     {
       "name": "DAGmate",
@@ -121,23 +120,6 @@
       ]
     },
     {
-      "name": "DagSphere",
-      "url": "https://daggertrade.com/sphere",
-      "icon": "🫧",
-      "layer": "KCC-20 · forensics",
-      "tagline": "See who really holds it",
-      "shows": "Live holder maps for every KCC-20 token — bubbles by share of supply, funding-cluster detection, deployer tags. Read-only by design.",
-      "origin": "community",
-      "featured": true,
-      "checks": [
-        {
-          "type": "homepage",
-          "date": "2026-09-12",
-          "what": "read-only chain data; free access code via the Dagger bot"
-        }
-      ]
-    },
-    {
       "name": "KasProof",
       "url": "https://kasproof.com",
       "icon": "📜",
@@ -220,7 +202,7 @@
         {
           "type": "compile",
           "date": "daily",
-          "what": "contracts parse-checked against silverc v1.0.0 in CI"
+          "what": "contracts parse-checked against current silverc in CI"
         },
         {
           "type": "onchain",
@@ -261,7 +243,8 @@
           "type": "homepage",
           "date": "2026-11-06"
         }
-      ]
+      ],
+      "note": "Android rescue builds shipped 24 and 25 December for people locked out after updating from 0.4.x to 0.5.x without a backup. KasWare’s own instruction: install over the existing app, and do not uninstall it or clear its data first"
     },
     {
       "name": "dotK",
@@ -282,7 +265,8 @@
           "type": "homepage",
           "date": "2026-11-06"
         }
-      ]
+      ],
+      "note": "Kaspire’s 24 December release notes say v1 name buying and listing are paused at the dotK developer’s request while v2 is prepared; looking names up still works. Not confirmed on dotK’s own site by this check"
     },
     {
       "name": "Kaspa Kii — Impulse",
@@ -301,7 +285,7 @@
         },
         {
           "type": "homepage",
-          "date": "2026-11-06"
+          "date": "2026-12-26"
         }
       ],
       "note": "mainnet deployment is the project’s own report (v0.4.0) — not yet independently verified on chain by this site"
@@ -312,16 +296,21 @@
       "icon": "🛡️",
       "layer": "Security · tooling",
       "tagline": "Red-team tools for covenant builders",
-      "shows": "kaspa-redteam for attacking and testing Silverscript contracts, KCC-20 wallet-hardening guidance, and a covenant bridge experiment verifying Ethereum finality with RISC Zero proofs.",
+      "shows": "kaspa-redteam, which attacks a Silverscript contract and reports only what consensus really accepted, plus KCC-20 wallet-hardening guidance and Kozmic Bridge, a proof-based USDC bridge between Ethereum and Kaspa L1.",
       "origin": "community",
       "featured": false,
       "checks": [
         {
+          "type": "source",
+          "date": "2026-12-26",
+          "what": "kasperolabs/kaspa-redteam and kasperolabs/kozmic-bridge"
+        },
+        {
           "type": "homepage",
-          "date": "2026-11-06"
+          "date": "2026-12-26"
         }
       ],
-      "note": "also the team behind SilverScript Studio"
+      "note": "also the team behind SilverScript Studio · Kozmic Bridge is unaudited by its own statement, and relies on the ZK opcode deprecated in December (see What moved)"
     },
     {
       "name": "Karat",
@@ -335,10 +324,50 @@
       "checks": [
         {
           "type": "homepage",
-          "date": "2026-11-06"
+          "date": "2026-12-26"
         }
       ],
       "note": "the grades are its own methodology, not an audit; its public API is marked coming soon"
+    },
+    {
+      "name": "Kastle",
+      "url": "https://kastle.cc",
+      "icon": "🏰",
+      "layer": "Wallet · KCC-20",
+      "tagline": "KCC-20 in a browser and mobile wallet",
+      "shows": "Sends, receives and swaps KCC-20 tokens, with KasSeal, KaspaRocket and Braid routes built into its swap screen, and shows what a covenant transaction moves before you sign it.",
+      "origin": "community",
+      "checks": [
+        {
+          "type": "source",
+          "date": "2026-12-26",
+          "what": "forbole/kastle; KCC-20 support in the v2.62.0 to v2.64.0 release notes"
+        },
+        {
+          "type": "homepage",
+          "date": "2026-12-26"
+        }
+      ],
+      "note": "features are taken from its own release notes, not tested by this site",
+      "isNew": true
+    },
+    {
+      "name": "HardKAS",
+      "url": "https://github.com/KasLabDevs/HardKas",
+      "icon": "🧰",
+      "layer": "Dev tooling",
+      "tagline": "A local test bench for Kaspa apps",
+      "shows": "A command line and TypeScript SDK for building on Kaspa L1 locally: a transaction simulator, replayable runs and a managed local node. Reached its first stable release, 1.0.0, on 24 November.",
+      "origin": "community",
+      "checks": [
+        {
+          "type": "source",
+          "date": "2026-12-26",
+          "what": "KasLabDevs/HardKas, v1.0.2 (2026-12-15)"
+        }
+      ],
+      "note": "mainnet is read-only by design: it will not sign or send there. Its simulator is still marked experimental",
+      "isNew": true
     }
   ],
   "venues": [
@@ -352,8 +381,8 @@
       "checks": [
         {
           "type": "onchain",
-          "date": "2026-09-12",
-          "what": "mainnet trades verified on chain"
+          "date": "2026-12-26",
+          "what": "98 launches on mainnet, attributed by the kascov indexer"
         },
         {
           "type": "homepage",
@@ -372,8 +401,8 @@
       "checks": [
         {
           "type": "onchain",
-          "date": "2026-11-06",
-          "what": "180 KaspaRocket lp-amm covenants live on mainnet, attributed by the kascov indexer"
+          "date": "2026-12-26",
+          "what": "220 launches live on mainnet, attributed by the kascov indexer"
         },
         {
           "type": "compile",
@@ -415,15 +444,14 @@
       "checks": [
         {
           "type": "onchain",
-          "date": "2026-11-04",
-          "what": "mainnet trades executed and verified via the Dagger integration"
+          "date": "2026-12-26",
+          "what": "56 launches and 2 graduated pools on mainnet, attributed by the kascov indexer"
         },
         {
           "type": "homepage",
           "date": "2026-11-06"
         }
-      ],
-      "note": "kascov’s venue feed has not yet named it — that attribution check is pending"
+      ]
     },
     {
       "name": "Braid (formerly KaspaKaha)",
@@ -435,7 +463,7 @@
       "checks": [
         {
           "type": "homepage",
-          "date": "2026-11-06"
+          "date": "2026-12-26"
         },
         {
           "type": "onchain",
@@ -475,8 +503,8 @@
       "checks": [
         {
           "type": "onchain",
-          "date": "2026-11-06",
-          "what": "named as a mainnet venue by the kascov indexer’s venue feed"
+          "date": "2026-12-26",
+          "what": "122 launches on mainnet, attributed by the kascov indexer"
         },
         {
           "type": "source",
@@ -499,8 +527,8 @@
       "checks": [
         {
           "type": "onchain",
-          "date": "2026-11-28",
-          "what": "attributed as a mainnet venue by kascov’s venues feed (program-byte attribution)"
+          "date": "2026-12-26",
+          "what": "8 launches and 2 pools on mainnet, attributed by the kascov indexer"
         },
         {
           "type": "homepage",
@@ -541,21 +569,6 @@
       ]
     },
     {
-      "name": "kcc20.info",
-      "url": "https://kcc20.info",
-      "icon": "📡",
-      "layer": "Covenants · KCC-20",
-      "tagline": "The keyless covenant indexer",
-      "shows": "Public JSON for tokens, holders, balances, covenant events and signing data — no API key, local-first, validated from a Kaspa node.",
-      "checks": [
-        {
-          "type": "homepage",
-          "date": "2026-09-12"
-        }
-      ],
-      "note": "its public API went dark in late November 2026 — this site’s chain feed now runs on kascov, exactly the hand-over its card foreshadowed; the site itself may yet return"
-    },
-    {
       "name": "Kasvio",
       "url": "https://kasvio.network",
       "icon": "🔬",
@@ -565,10 +578,10 @@
       "checks": [
         {
           "type": "homepage",
-          "date": "2026-11-06"
+          "date": "2026-12-26"
         }
       ],
-      "note": "community reports name it the successor to kcc20.info — unconfirmed by this site"
+      "note": "kcc20.info, this site’s original data source, now forwards here"
     }
   ],
   "underReview": [
@@ -590,19 +603,15 @@
     },
     {
       "name": "KOB — Kaspa Order Book (RossKU/kob)",
-      "why": "open-source covenant order book shipped as an Argent app, testnet-10 — listed when a mainnet deployment or a clean compile check against the current toolchain is confirmed"
+      "why": "open-source covenant order book, still testnet-10 only: its README says mainnet is not launched and there has been no external audit (checked 2026-12-26)"
     },
     {
       "name": "KA$H covenant stablecoin (KASperience)",
       "why": "lock-KAS-to-mint stablecoin with a stability pool, testnet-10 by its own account — listed on mainnet evidence"
     },
     {
-      "name": "Kastle wallet",
-      "why": "live wallet with covenant-based .k name support; KCC-20 support is in development per its own repo — listed when it lands"
-    },
-    {
-      "name": "HardKAS (KasLabDevs)",
-      "why": "local-first covenant dev framework (simulator, replay, visual IDE) in hardened alpha — listed when it stabilises or sees adoption"
+      "name": "DagSphere",
+      "why": "paused by its team, so its card has come off the board; it returns if the holder maps reopen"
     }
   ]
 }

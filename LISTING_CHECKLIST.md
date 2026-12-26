@@ -30,7 +30,7 @@ directory information, not proof.
 
 - `compile` checks re-run **daily** in scheduled CI.
 - Repo liveness (tags, pushes) refreshes **every 4 hours** from the GitHub API.
-- Chain stats refresh **every 4 hours** from two independent indexers (kcc20.info + kascov.io).
+- Chain stats refresh **every 4 hours** from the kascov.io indexer (the second source, kcc20.info, went dark in November 2026).
 - `homepage` and `onchain` checks carry their date; they are point-in-time.
 
 ## Suggesting an entry

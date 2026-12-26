@@ -32,7 +32,7 @@
       "allTime": "covenants created on Kaspa mainnet (all time)",
       "alive": "live covenant states",
       "transitions": "KCC-20 tokens indexed",
-      "yesterday": "{n} covenant events yesterday",
+      "last24h": "{n} covenant events in the last 24 hours",
       "src": "from kascov.io · refreshed every 4 hours",
       "breakdown": "What the {k}k actually is:",
       "live": "live",
@@ -130,7 +130,7 @@
       "<strong>Covenant</strong> — a lock on coins that dictates how they're allowed to move <em>next</em>. Not advice, not a bookkeeper's note: consensus rejects any spend that breaks it.",
       "<strong>Lineage (KIP-17)</strong> — a covenant can prove where its coins came from, so rules can follow coins across many transactions.",
       "<strong>Covenant ID (KIP-20)</strong> — a stable identity for a covenant, so one contract can own things and be found again.",
-      "<strong>Inline ZK (KIP-16)</strong> — zero-knowledge proof checking, live on mainnet since 2026-06-30."
+      "<strong>Inline ZK (KIP-16)</strong> — zero-knowledge proof checking, live on mainnet since 2026-06-30. Deprecated for new contracts since December 2026 over security concerns."
     ],
     "quote": "Before Toccata, Kaspa was a very fast cash register. After Toccata, it's a cash register that can also hold escrow, run a vault, and issue tokens — with the rules built into the machine.",
     "next": "Next: Meet the stack →"
@@ -315,7 +315,7 @@
           "mine blocks faster"
         ],
         "correct": 1,
-        "why": "A covenant can require a valid zero-knowledge proof before coins move — live on mainnet since 2026-06-30."
+        "why": "A covenant can require a valid zero-knowledge proof before coins move — live on mainnet since 2026-06-30, though deprecated for new contracts since December 2026 over security concerns."
       }
     ],
     "meet-the-stack": [

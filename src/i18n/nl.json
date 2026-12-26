@@ -32,7 +32,7 @@
       "allTime": "covenants aangemaakt op Kaspa mainnet (totaal)",
       "alive": "actieve covenant-states",
       "transitions": "geïndexeerde KCC-20-tokens",
-      "yesterday": "{n} covenant-events gisteren",
+      "last24h": "{n} covenant-events in de afgelopen 24 uur",
       "src": "van kascov.io · elke 4 uur ververst",
       "breakdown": "Wat die {k}k eigenlijk is:",
       "live": "live",
@@ -130,7 +130,7 @@
       "<strong>Covenant</strong> — een slot op munten dat bepaalt hoe ze <em>hierna</em> mogen bewegen. Geen advies, geen notitie van een boekhouder: de consensus weigert elke besteding die het breekt.",
       "<strong>Lineage (KIP-17)</strong> — een covenant kan bewijzen waar zijn munten vandaan komen, zodat regels munten over vele transacties heen kunnen volgen.",
       "<strong>Covenant-ID (KIP-20)</strong> — een stabiele identiteit voor een covenant, zodat één contract dingen kan bezitten en terug te vinden is.",
-      "<strong>Inline ZK (KIP-16)</strong> — controle van zero-knowledge-bewijzen, live op mainnet sinds 2026-06-30."
+      "<strong>Inline ZK (KIP-16)</strong> — controle van zero-knowledge-bewijzen, live op mainnet sinds 2026-06-30. Sinds december 2026 afgeraden (deprecated) voor nieuwe contracten vanwege beveiligingszorgen."
     ],
     "quote": "Vóór Toccata was Kaspa een heel snelle kassa. Na Toccata is het een kassa die ook escrow kan houden, een kluis kan draaien en tokens kan uitgeven — met de regels ingebouwd in de machine.",
     "next": "Volgende: Maak kennis met de stack →"
@@ -315,7 +315,7 @@
           "sneller blokken minen"
         ],
         "correct": 1,
-        "why": "Een covenant kan een geldig zero-knowledge-bewijs eisen voordat munten bewegen — live op mainnet sinds 2026-06-30."
+        "why": "Een covenant kan een geldig zero-knowledge-bewijs eisen voordat munten bewegen — live op mainnet sinds 2026-06-30. Sinds december 2026 afgeraden (deprecated) voor nieuwe contracten vanwege beveiligingszorgen."
       }
     ],
     "meet-the-stack": [

@@ -1,5 +1,35 @@
 [
   {
+    "date": "2026-12-26",
+    "kind": "finding",
+    "title": "Do not build new covenants on Kaspa’s ZK opcode",
+    "body": "Kaspa’s inline ZK opcode (OpZkPrecompile, KIP-16) is now deprecated. rusty-kaspa v2.3.0, released 16 December, marks it “avoid in new scripts” and removes the ZK toolkit; Silverscript v1.0.3 removes its ZK builtins too. There are two causes. First, RISC Zero disclosed a critical flaw on 11 November, and Kaspa’s built-in RISC Zero STARK check is still unsound because its rules are fixed in consensus. Second, the Ethereum Foundation warned on 6 December that BN254, the curve behind the Groth16 check, should be treated as insecure. The opcode still runs on mainnet so that existing covenants stay spendable. Ordinary KAS and covenants that do not use ZK are not affected, according to the Kaspa docs. If you hold funds in a covenant that relies on a ZK proof, ask its team what they recommend. The docs still listed the Groth16 path as active when we checked; the newer node release deprecates the whole opcode. This site’s ZK wording is corrected in all 12 languages."
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "finding",
+    "title": "Using Kaspa with a Ledger? Update it and move your funds",
+    "body": "This is a Ledger flaw, not a Kaspa one. Ledger reported on 15 December that a random-number function in its device software was biased, so someone with enough signatures from the same address could work out its private key. The Kaspa app is one of those affected; recovery phrases are not. Ledger released the fix on 11 December and tells Kaspa app users to update both the app and Ledger OS, then move their funds. Follow the steps in Ledger’s own report, “OS Randomness & Signatures”, on ledger.com. Be wary of anyone who offers to recover funds for you."
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "stack",
+    "title": "rusty-kaspa v2.3.0, Silverscript v1.0.3 and a post-quantum testnet",
+    "body": "rusty-kaspa v2.3.0 (16 December) lets a node list every coin belonging to a covenant, using the optional --covenant-index setting, so apps can rely less on third-party indexers. It also adds paged coin queries and lookup of transactions by accepting block. Nodes that already run --utxoindex will be asked to rebuild that index on first start. Silverscript v1.0.3 (19 December) drops ZK support and improves code formatting; all eight contracts from this site’s covenant designer still compile. Argent now builds on that release but still has no tagged release of its own. On 25 December the core developers opened testnet-14, an experimental network for post-quantum signatures and proof checks inside scripts. None of its new opcodes are active on mainnet, and no mainnet date is set. New in the proposals list: a draft that documents the multisig layout Kaspa wallets already use."
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "ecosystem",
+    "title": "Board check: Kastle and HardKAS join, KForge confirmed on chain",
+    "body": "Every listed link was re-checked. Kastle joins the board now that its KCC-20 support has shipped, and HardKAS joins after its first stable release. The kascov indexer now attributes KForge on mainnet, with 56 launches; it counts 220 for KaspaRocket, 122 for KasSeal, 98 for KRON and 8 for KasForge. kcc20.info now forwards to Kasvio, so its separate card is gone. DagSphere is paused and moves off the board. KasWare released Android rescue builds for people locked out after an update: install over the existing app and do not uninstall it first. The directory gains Kozmic Bridge and Kaspa Browser, and notes three projects whose site or repository did not load."
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "site",
+    "title": "Correction: our covenant activity chart covered 24 hours, not 10 days",
+    "body": "Since 28 November the home page figure for “covenant events yesterday” and the status page chart were mislabelled. Our script read Kaspa’s DAA score as one tick per second; it is about ten. So the “last 10 days” chart really covered 24 hours, and “yesterday” was a slice of about two and a half hours, which made activity look far lower than it was. Both now show the last 24 hours, and the script stops if the feed’s window is not 24 hours. The all-time covenant total, live states and token counts were not affected."
+  },
+  {
     "date": "2026-11-28",
     "kind": "site",
     "title": "The builders directory: all 65 covenant builders on one page",

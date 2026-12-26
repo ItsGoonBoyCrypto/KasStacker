@@ -1,5 +1,5 @@
 ---
-// The homepage odometer: total covenants on mainnet + yesterday's activity,
+// The homepage odometer: total covenants on mainnet + the last 24 hours' activity,
 // from the same kascov snapshot that powers the status page.
 // Build-time data only — nothing is fetched in the visitor's browser.
 import stats from '@data/chainstats.json';
@@ -10,7 +10,7 @@ const L = {
   allTime: 'covenants created on Kaspa mainnet (all time)',
   alive: 'live covenant states',
   transitions: 'KCC-20 tokens indexed',
-  yesterday: '{n} covenant events yesterday',
+  last24h: '{n} covenant events in the last 24 hours',
   src: 'from kascov.io · refreshed every 4 hours',
   breakdown: 'What the {k}k actually is:',
   live: 'live',
@@ -24,13 +24,11 @@ const liveStates = stats.totals.liveStates;
 const tokensIndexed = stats.tokens.indexed;
 const tpl = stats.kascov?.templates;
 const pts = stats.series.points;
-// The final bucket is the partial current day — the one before it is the
-// last complete 24h window.
-const yesterday = pts.length >= 2 ? pts[pts.length - 2].events : null;
+const last24h = stats.series.total;
 const updated = stats.generatedAt.slice(0, 10);
 const fmt = (n: number | null) => (n === null ? '—' : n.toLocaleString('en-US'));
 
-// Sparkline over the recent daily event series (build-time SVG, no JS needed).
+// Sparkline over the last 24 hours of events (build-time SVG, no JS needed).
 const W = 220;
 const H = 44;
 const max = Math.max(...pts.map((p) => p.events), 1);
@@ -56,9 +54,7 @@ const line = pts
       <svg class="p-spark" viewBox={`0 0 ${W} ${H}`} width={W} height={H} aria-hidden="true">
         <polyline points={line} fill="none" stroke="var(--teal-bright)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.9" />
       </svg>
-      {yesterday !== null && (
-        <span class="p-delta">{L.yesterday.replace('{n}', yesterday.toLocaleString('en-US'))}</span>
-      )}
+      <span class="p-delta">{L.last24h.replace('{n}', last24h.toLocaleString('en-US'))}</span>
       <span class="p-src">{L.src} · {updated}</span>
     </div>
   </div>

@@ -52,7 +52,7 @@
   {
     "id": "inline-zk",
     "term": "Inline ZK (KIP-16)",
-    "def": "Zero-knowledge proof verification inside Kaspa script (the OpZkPrecompile opcode) — the chain can check that something happened without seeing the details. Live on mainnet since 2026-06-30."
+    "def": "Zero-knowledge proof verification inside Kaspa script (the OpZkPrecompile opcode): the chain can check that something happened without seeing the details. Live on mainnet since 2026-06-30, but deprecated in rusty-kaspa v2.3.0 (2026-12-16) over security concerns with the proof systems behind it. It still runs for existing covenants; do not use it in new ones."
   },
   {
     "id": "kascov",
@@ -153,5 +153,10 @@
     "id": "based-app",
     "term": "Based App",
     "def": "The official docs' name (introduced 2026-09-17) for the in-construction track between covenants and full vProgs: one app written in Rust, running in a managed environment with built-in accounts, balances and shared-state concurrency. Not deployable today — if your product is asset rules on specific coins, covenants remain the current path."
+  },
+  {
+    "id": "testnet-14",
+    "term": "Testnet-14 (TN14)",
+    "def": "An experimental Kaspa test network, opened 2026-12-25, for post-quantum signatures and proof verification in covenant scripts. Its new opcodes are not active on mainnet and have no activation date there. Everyday covenant testing stays on testnet-10."
   }
 ]

@@ -32,7 +32,7 @@
       "allTime": "Covenants auf dem Kaspa-mainnet erstellt (insgesamt)",
       "alive": "aktive Covenant-States",
       "transitions": "indexierte KCC-20-Token",
-      "yesterday": "{n} Covenant-Events gestern",
+      "last24h": "{n} Covenant-Events in den letzten 24 Stunden",
       "src": "von kascov.io · alle 4 Stunden aktualisiert",
       "breakdown": "Was hinter den {k}k wirklich steckt:",
       "live": "live",
@@ -130,7 +130,7 @@
       "<strong>Covenant</strong> — ein Schloss auf Coins, das vorschreibt, wie sie sich als <em>Nächstes</em> bewegen dürfen. Kein Ratschlag, keine Buchhalter-Notiz: Der Konsens lehnt jede Ausgabe ab, die dagegen verstößt.",
       "<strong>Lineage (KIP-17)</strong> — ein Covenant kann beweisen, woher seine Coins stammen, sodass Regeln Coins über viele Transaktionen hinweg folgen können.",
       "<strong>Covenant-ID (KIP-20)</strong> — eine stabile Identität für einen Covenant, damit ein Vertrag Dinge besitzen und wiedergefunden werden kann.",
-      "<strong>Inline ZK (KIP-16)</strong> — Prüfung von Zero-Knowledge-Beweisen, live auf dem mainnet seit dem 30.06.2026."
+      "<strong>Inline ZK (KIP-16)</strong> — Prüfung von Zero-Knowledge-Beweisen, live auf dem mainnet seit dem 30.06.2026. Seit Dezember 2026 wegen Sicherheitsbedenken für neue Contracts als veraltet eingestuft."
     ],
     "quote": "Vor Toccata war Kaspa eine sehr schnelle Registrierkasse. Nach Toccata ist es eine Registrierkasse, die auch Treuhand halten, einen Tresor betreiben und Tokens ausgeben kann — mit den Regeln fest in die Maschine eingebaut.",
     "next": "Weiter: Lern den Stack kennen →"
@@ -315,7 +315,7 @@
           "Blöcke schneller zu minen"
         ],
         "correct": 1,
-        "why": "Ein Covenant kann einen gültigen Zero-Knowledge-Beweis verlangen, bevor Coins sich bewegen — live auf dem mainnet seit dem 30.06.2026."
+        "why": "Ein Covenant kann einen gültigen Zero-Knowledge-Beweis verlangen, bevor Coins sich bewegen — live auf dem mainnet seit dem 30.06.2026. Seit Dezember 2026 wegen Sicherheitsbedenken für neue Contracts als veraltet eingestuft."
       }
     ],
     "meet-the-stack": [

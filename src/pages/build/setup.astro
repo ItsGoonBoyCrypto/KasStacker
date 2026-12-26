@@ -45,15 +45,18 @@ cd argent
     <pre><code>cargo run -- build examples/tickets.ag --out examples/build/tickets
 cargo run --bin argentc -- inspect examples/build/tickets</code></pre>
     <p>
-      Honest caveat, checked 2026-09-10: Argent has no tagged release and describes itself as
-      not yet release-ready — set it up to prototype, not to hold funds.
+      Honest caveat, checked 2026-12-26: Argent has no tagged release and describes itself as
+      not yet release-ready — set it up to prototype, not to hold funds. Its own
+      <code>./check.sh</code> was also failing upstream in this site's 2026-12-25 run, so a red
+      result there may not be your setup.
     </p>
 
     <p class="verified">
       All commands above are verbatim from the two repositories' READMEs — and this site's CI
       <a href="https://github.com/ItsGoonBoyCrypto/KasStacker/actions/workflows/verify-build-commands.yml" rel="noopener">re-runs
       them in fresh containers daily</a>, so a change upstream shows up as a red run rather
-      than a stale guide. Last proven: 2026-09-11. Expect the usual Rust first-build wait
+      than a stale guide. Last checked run: 2026-12-25, with everything passing except Argent's
+      <code>./check.sh</code>. Expect the usual Rust first-build wait
       on <code>cargo test</code>.
     </p>
 

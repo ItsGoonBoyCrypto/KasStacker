@@ -50,7 +50,7 @@
         "mine blocks faster"
       ],
       "correct": 1,
-      "why": "A covenant can require a valid zero-knowledge proof before coins move — live on mainnet since 2026-06-30."
+      "why": "A covenant can require a valid zero-knowledge proof before coins move — live on mainnet since 2026-06-30, though deprecated for new contracts since December 2026 over security concerns."
     }
   ],
   "meet-the-stack": [

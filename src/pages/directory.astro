@@ -142,8 +142,9 @@ const newCount = entries.filter((e) => e.source === 'thread-new').length;
   .dir-cat { margin: 0 0 34px; }
   .cat-t { font-size: 1.15rem; margin: 0 0 12px; }
   .cat-n { color: var(--faint); font-weight: 600; font-size: 0.85rem; margin-left: 6px; }
-  .rows { display: grid; gap: 10px; }
+  .rows { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .row {
+    overflow-wrap: anywhere;
     background: var(--surface);
     border: 1px solid var(--border-soft);
     border-radius: 10px;

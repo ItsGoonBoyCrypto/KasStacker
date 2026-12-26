@@ -32,7 +32,7 @@
       "allTime": "covenants créés sur le mainnet Kaspa (depuis le début)",
       "alive": "états de covenant actifs",
       "transitions": "tokens KCC-20 indexés",
-      "yesterday": "{n} événements de covenant hier",
+      "last24h": "{n} événements de covenant sur les dernières 24 heures",
       "src": "de kascov.io · actualisé toutes les 4 heures",
       "breakdown": "Ce que représentent vraiment ces {k}k :",
       "live": "actifs",
@@ -130,7 +130,7 @@
       "<strong>Covenant</strong> — un verrou sur des fonds qui dicte comment ils ont le droit de bouger <em>ensuite</em>. Ni un conseil, ni une note de comptable : le consensus rejette toute dépense qui l'enfreint.",
       "<strong>Lignée (KIP-17)</strong> — un covenant peut prouver d'où viennent ses fonds, pour que les règles suivent l'argent à travers de nombreuses transactions.",
       "<strong>Identifiant de covenant (KIP-20)</strong> — une identité stable pour un covenant, pour qu'un contrat puisse posséder des choses et être retrouvé.",
-      "<strong>ZK intégré (KIP-16)</strong> — la vérification de preuves zero-knowledge, active sur le mainnet depuis le 30 juin 2026."
+      "<strong>ZK intégré (KIP-16)</strong> — la vérification de preuves zero-knowledge, active sur le mainnet depuis le 30 juin 2026. Déprécié pour les nouveaux contrats depuis décembre 2026 pour des raisons de sécurité."
     ],
     "quote": "Avant Toccata, Kaspa était une caisse enregistreuse très rapide. Après Toccata, c'est une caisse enregistreuse qui peut aussi tenir un séquestre, faire tourner un coffre-fort et émettre des tokens — avec les règles intégrées à la machine.",
     "next": "Suivant : Découvrez la stack →"
@@ -315,7 +315,7 @@
           "miner des blocs plus vite"
         ],
         "correct": 1,
-        "why": "Un covenant peut exiger une preuve zero-knowledge valide avant que les fonds ne bougent — actif sur le mainnet depuis le 30 juin 2026."
+        "why": "Un covenant peut exiger une preuve zero-knowledge valide avant que les fonds ne bougent — actif sur le mainnet depuis le 30 juin 2026. Déprécié pour les nouveaux contrats depuis décembre 2026 pour des raisons de sécurité."
       }
     ],
     "meet-the-stack": [

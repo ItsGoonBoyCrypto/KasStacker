@@ -22,5 +22,11 @@
     "pr": 37,
     "label": "Pay-to-Public-Key-Hash via P2SH",
     "note": "new draft: a P2PKH convention built on P2SH"
+  },
+  {
+    "repo": "kaspanet/kccs",
+    "pr": 43,
+    "label": "Deployed Purpose 45 multisig layout",
+    "note": "informational draft: documents the multisig layout the Go wallet and rusty-kaspa already use, so other tools can find and spend those funds"
   }
 ]

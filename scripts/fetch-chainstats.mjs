@@ -15,7 +15,7 @@ const get = async (path) => {
 
 const [tpl, act, cons] = await Promise.all([
   get('/data/mainnet/templates.json'),
-  get('/data/mainnet/activity.json'),
+  get('/data/mainnet/activity.json?range=24h'),
   get('/data/mainnet/consistency.json'),
 ]);
 
@@ -27,22 +27,21 @@ const reviewed = fam('reviewed KCC-20')[0] ?? null;
 const p2sh = fam('p2sh commitment')[0] ?? null;
 const escrow = fam('SilverScript')[0] ?? null;
 
-// Daily series from DAA-bucketed activity (≈1 DAA per second; 86,400 per day).
-const DAY_DAA = 86400;
-const days = new Map();
-for (const b of act.buckets ?? []) {
-  const day = Math.floor(b.daa / DAY_DAA);
-  const cur = days.get(day) ?? { events: 0 };
-  cur.events += (b.births ?? 0) + (b.burns ?? 0) + (b.moves ?? 0);
-  days.set(day, cur);
+// Last-24-hours series. Kaspa's DAA score advances ~10 per second (10 blocks
+// per second since Crescendo), so 24 hours is 864,000 DAA. kascov leaves out
+// buckets with no events; those are filled in as zero.
+const DAA_PER_SEC = 10;
+const DAY_DAA = 86400 * DAA_PER_SEC;
+const span = act.tip_daa - act.window_start_daa;
+if (act.range !== '24h' || !(act.bucket_daa > 0) || span < DAY_DAA * 0.95 || span > DAY_DAA * 1.1) {
+  throw new Error(`unexpected activity window (range ${act.range}, ${span} DAA) — refusing to mislabel it as 24 hours`);
 }
-const dayKeys = [...days.keys()].sort((a, b) => a - b);
-// Anchor wall-clock per day bucket from the tip (tip_daa ↔ tip_at_ms).
-const tipDay = Math.floor(act.tip_daa / DAY_DAA);
-const points = dayKeys.map((d) => ({
-  t: act.tip_at_ms - (tipDay - d) * 86400 * 1000,
-  events: days.get(d).events,
-}));
+const byDaa = new Map((act.buckets ?? []).map((b) => [b.daa, (b.births ?? 0) + (b.burns ?? 0) + (b.moves ?? 0)]));
+const points = [];
+for (let daa = act.window_start_daa; daa <= act.tip_daa; daa += act.bucket_daa) {
+  if (daa < act.tip_daa - DAY_DAA) continue; // bucket starts before the 24h window
+  points.push({ t: act.tip_at_ms - ((act.tip_daa - daa) / DAA_PER_SEC) * 1000, events: byDaa.get(daa) ?? 0 });
+}
 
 const out = {
   generatedAt: new Date().toISOString(),
@@ -59,8 +58,9 @@ const out = {
     kcc20TemplateTokens: kcc20?.covenants ?? null,
   },
   series: {
-    range: `${points.length}d`,
-    bucketSeconds: 86400,
+    range: '24h',
+    bucketSeconds: act.bucket_daa / DAA_PER_SEC,
+    total: points.reduce((n, p) => n + p.events, 0),
     points,
   },
   kascov: {
@@ -79,4 +79,4 @@ const out = {
 };
 if (!out.totals.covenantsCreated) throw new Error('no covenant count — refusing to write empty stats');
 await writeFile(join(root, 'data', 'chainstats.json'), JSON.stringify(out, null, 2) + '\n');
-console.log(`wrote data/chainstats.json — ${out.totals.covenantsCreated} covenants, ${points.length} day buckets, ${out.tokens.indexed} tokens indexed`);
+console.log(`wrote data/chainstats.json — ${out.totals.covenantsCreated} covenants, ${out.series.total} events in 24h, ${out.tokens.indexed} tokens indexed`);

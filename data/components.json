@@ -7,7 +7,7 @@
     "plain": "Rules built into the money itself. A covenant is a lock on coins that says exactly how they are allowed to move next — and the chain refuses any spend that breaks the rule.",
     "analogy": "The vault door: the combination logic is machined into the door itself, not written on a sign next to it.",
     "repo": "kaspanet/rusty-kaspa",
-    "docs": "https://docs.kaspa.org/programmability/covenants",
+    "docs": "https://docs.kaspa.org/programmability/covenant-state",
     "playground": "https://kascov.io",
     "maturity": "production",
     "stateModel": "UTXO + covenants (KIP-17 lineage, KIP-20 covenant ids)",
@@ -22,7 +22,7 @@
       "writing whole apps by hand — use a language on top"
     ],
     "network": "L1",
-    "since": "2026 (Toccata upgrade; KIP-16 inline ZK live 2026-06-30)",
+    "since": "2026 (Toccata upgrade, live 2026-06-30). The KIP-16 inline ZK opcode is deprecated for new scripts since rusty-kaspa v2.3.0 (2026-12-16)",
     "mainnet": true
   },
   {
@@ -33,7 +33,7 @@
     "plain": "A language for writing rules the chain itself enforces — without wiring the raw script by hand. You describe the allowed state changes; the compiler produces the covenant.",
     "analogy": "Writing the combination logic for the vault door — without machining the door yourself.",
     "repo": "kaspanet/silverscript",
-    "docs": "https://docs.kaspa.org/toccata/silverscript",
+    "docs": "https://docs.kaspa.org/programmability/silverscript",
     "playground": "https://silverscriptstudio.com",
     "maturity": "pre-audit",
     "stateModel": "single-contract UTXO covenant",
@@ -51,7 +51,7 @@
       "anything account-model"
     ],
     "network": "L1",
-    "since": "v1.0.0 released 2026-09-09",
+    "since": "v1.0.0 released 2026-09-09; v1.0.3 (2026-12-19) removed the ZK builtins",
     "mainnet": true
   },
   {
@@ -62,7 +62,7 @@
     "plain": "An app framework one level up: instead of one contract, you write actors — separate covenants that talk to each other — and Argent compiles the whole app down through Silverscript.",
     "analogy": "Many vault doors that work together: each actor is a door, and Argent wires the corridors between them.",
     "repo": "argent-lang/argent",
-    "docs": null,
+    "docs": "https://docs.kaspa.org/programmability/argent",
     "playground": null,
     "maturity": "experimental",
     "stateModel": "multi-actor covenants",

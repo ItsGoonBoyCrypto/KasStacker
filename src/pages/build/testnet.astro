@@ -25,6 +25,14 @@ import Checklist from '@components/Checklist.astro';
       real funds.
     </p>
 
+    <p>
+      <strong>Testnet-14</strong> is a separate, experimental network that opened on 2026-12-25 for
+      post-quantum signatures and proof verification in scripts. Its new opcodes are not active on
+      mainnet, so use it to explore, not to prove a covenant you plan to ship. The
+      <a href="https://github.com/kaspanet/rusty-kaspa/blob/tn14/docs/testnet14.md" rel="noopener">official TN14 guide</a>
+      covers running a node.
+    </p>
+
     <h2>Test funds</h2>
     <p>
       The community faucet at <a href="https://faucet.kaspanet.io" rel="noopener">faucet.kaspanet.io</a>
@@ -35,7 +43,7 @@ import Checklist from '@components/Checklist.astro';
     <h2>Connecting a node</h2>
     <p>
       Run your own <a href="https://github.com/kaspanet/rusty-kaspa" rel="noopener">rusty-kaspa</a>
-      node with <code>--testnet</code>, or use the public node network's resolver endpoints,
+      node with <code>--testnet</code> (building v2.3.0 from source needs Rust 1.95 or newer), or use the public node network's resolver endpoints,
       which follow this wRPC pattern:
     </p>
     <pre><code>https://&lt;resolver&gt;/v2/kaspa/testnet-10/tls/wrpc/borsh</code></pre>

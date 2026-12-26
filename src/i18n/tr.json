@@ -32,7 +32,7 @@
       "allTime": "Kaspa mainnet'te oluşturulan covenant (tüm zamanlar)",
       "alive": "canlı covenant durumları",
       "transitions": "endekslenen KCC-20 token'ları",
-      "yesterday": "dün {n} covenant olayı",
+      "last24h": "son 24 saatte {n} covenant olayı",
       "src": "kascov.io'dan · her 4 saatte bir güncellenir",
       "breakdown": "Bu {k}k aslında ne:",
       "live": "canlı",
@@ -130,7 +130,7 @@
       "<strong>Covenant</strong> — coin'lerin <em>bundan sonra</em> nasıl hareket edebileceğini dikte eden, coin'lerin üzerindeki bir kilit. Tavsiye değil, bir defterci notu değil: kuralı bozan her harcamayı konsensüs reddeder.",
       "<strong>Lineage / soy kaydı (KIP-17)</strong> — bir covenant, coin'lerinin nereden geldiğini kanıtlayabilir; böylece kurallar coin'leri birçok işlem boyunca takip edebilir.",
       "<strong>Covenant ID (KIP-20)</strong> — bir covenant için sabit bir kimlik; böylece tek bir sözleşme bir şeylere sahip olabilir ve tekrar bulunabilir.",
-      "<strong>Satır içi ZK (KIP-16)</strong> — sıfır bilgi kanıtı denetimi, 2026-06-30'dan beri mainnet'te canlı."
+      "<strong>Satır içi ZK (KIP-16)</strong> — sıfır bilgi kanıtı denetimi, 2026-06-30'dan beri mainnet'te canlı. Güvenlik endişeleri nedeniyle Aralık 2026'dan beri yeni sözleşmeler için kullanımdan kaldırıldı (deprecated)."
     ],
     "quote": "Toccata'dan önce Kaspa çok hızlı bir yazar kasaydı. Toccata'dan sonra ise emanet tutabilen, kasa çalıştırabilen ve token çıkarabilen bir yazar kasa — kuralları makinenin içine işlenmiş hâlde.",
     "next": "Sıradaki: Stack ile tanış →"
@@ -315,7 +315,7 @@
           "blokları daha hızlı kazmayı"
         ],
         "correct": 1,
-        "why": "Bir covenant, coin'ler hareket etmeden önce geçerli bir sıfır bilgi kanıtı şart koşabilir — 2026-06-30'dan beri mainnet'te canlı."
+        "why": "Bir covenant, coin'ler hareket etmeden önce geçerli bir sıfır bilgi kanıtı şart koşabilir — 2026-06-30'dan beri mainnet'te canlı. Güvenlik endişeleri nedeniyle Aralık 2026'dan beri yeni sözleşmeler için kullanımdan kaldırıldı (deprecated)."
       }
     ],
     "meet-the-stack": [

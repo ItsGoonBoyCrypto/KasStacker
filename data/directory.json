@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T14:50:34.887Z",
+  "generatedAt": "2026-12-26T09:58:56.260Z",
   "provenance": {
-    "roundup": "Community-compiled builders list by GoonBoyCrypto — base list checked 2 Nov 2026, statuses and six new names updated in the 27 Nov 2026 X roundup; homepages of the new entries re-checked by this site on 28 Nov 2026.",
+    "roundup": "Community-compiled builders list by GoonBoyCrypto — base list checked 2 Nov 2026, statuses and six new names updated in the 27 Nov 2026 X roundup; homepages of the new entries re-checked by this site on 28 Nov 2026. Every link re-checked, and changed entries updated, on 26 Dec 2026.",
     "caveat": "A directory row is a sighting, not an endorsement and not a KasStacker verification — only entries marked “on the verified board” passed this site’s listing checks."
   },
   "entries": [
@@ -77,10 +77,11 @@
       "github": "https://github.com/RossKU/kob",
       "x": null,
       "website": null,
-      "lastVerified": "2026-11-02",
+      "lastVerified": "2026-12-26",
       "desc": "Open-source permissionless spot limit order book for KCC-20 and KRON tokens: each order is a SilverScript covenant UTXO shipped as an Argent app, with permissionless matchers who earn the spread, no sequencer or admin key, a long list of order types (stop, OCO, TWAP and more), an x402 payment profile, a web app (KasWare or Kaspire), CLI and executor releases. README says testnet-10 is for testing and that mainnet launches as a canary, pre-audit, with no external audit planned; I could not confirm a mainnet deployment. GitHub RossKU/kob: Rust, created Oct 5, last push Nov 2, 3 stars. No public website or X account verified.",
       "board": "review",
-      "source": "roundup"
+      "source": "roundup",
+      "note": "still testnet-10 only: its README says mainnet is not launched (26 Dec)"
     },
     {
       "name": "KForge",
@@ -90,10 +91,11 @@
       "github": null,
       "x": "https://x.com/KForge_xyz",
       "website": "https://www.kforge.xyz",
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-26",
       "desc": "Launchpad and DEX built from covenants, built by Kaspa Daily (KForge's X bio says 'build by @DailyKaspa'; Kaspa Daily posts about it). Live on mainnet since 4 Nov 2026: day one saw 1.2M+ KAS volume, 882 trades, 21 launches and a first graduation. Live on Dagger, Braid and Kaspire. Fixed 1B supply, standard KCC-20 verified against the reference, ~100,000 KAS fills the curve then graduates to an ownerless pool, creators get 40% of each 1% fee, 10% of fees buy back and burn. kascov venues.json had not named it yet when checked 6 Nov. No public GitHub found.",
       "board": "listed",
-      "source": "roundup"
+      "source": "roundup",
+      "note": "kascov now attributes it on mainnet: 56 launches, 2 graduated pools (26 Dec)"
     },
     {
       "name": "KaspaRocket",
@@ -103,10 +105,11 @@
       "github": "https://github.com/La-Gauffre/KaspaRocket-Silverscript-Contract",
       "x": "https://x.com/KaspaRocket",
       "website": "https://www.kasparocket.fun",
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-26",
       "desc": "Fair-launch KCC-20 launchpad: dual-phase bonding curve then constant-product AMM, with its SilverScript contracts published. kascov counts 180 mainnet launches (checked 6 Nov). Says its pool treasury will be KaspaDollar's wallet and a funding token is announced for Nov 5.",
       "board": "listed",
-      "source": "roundup"
+      "source": "roundup",
+      "note": "kascov counts 220 mainnet launches (26 Dec)"
     },
     {
       "name": "Kasseal",
@@ -116,10 +119,11 @@
       "github": "https://github.com/Sealkaspa/kasseal-sdk",
       "x": "https://x.com/Kaspaseal",
       "website": "https://app.kasseal.com",
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-26",
       "desc": "Fixed-supply launchpad: every token is 1.2B KCC-20 (800M on a linear curve, 400M reserved for the pool), graduating to a TOKEN/KAS pool with a 0.30% swap fee. Live on mainnet; kascov counts 108 launches (checked 6 Nov). Open-source TypeScript SDK @kassealhq/sdk.",
       "board": "listed",
-      "source": "roundup"
+      "source": "roundup",
+      "note": "kascov counts 122 mainnet launches (26 Dec)"
     },
     {
       "name": "KasForge (PumpForge)",
@@ -129,11 +133,11 @@
       "github": null,
       "x": "https://x.com/Pump_Forge_",
       "website": "https://pumpforge.tech",
-      "lastVerified": "2026-11-28",
+      "lastVerified": "2026-12-26",
       "desc": "PumpForge is a multi-chain non-custodial launchpad site (Solana, pump.fun, Base, BNB, Robinhood Chain, Kaspa). KasForge is its native Kaspa L1 launchpad built on covenants: bonding-curve launches with locked creator allocations, on Testnet 10 now, mainnet after an independent audit (its own site). Its kron.pumpforge.tech page browses KRON markets with KasWare. Dagger's Oct 19 post says KasForge's orders are matched by PumpForge's sequencer, so it is not purely covenant-settled like the others. kaspa.pumpforge.tech rendered blank for me, so app details come from the homepage and Dagger. No dedicated public KasForge contracts repo found (ForgeVault contracts are a separate PumpForge product).",
       "board": "listed",
       "source": "roundup",
-      "note": "mainnet since 7 Nov — attributed as a mainnet venue by kascov’s venue feed (checked 2026-11-28)"
+      "note": "mainnet since 7 Nov; kascov counts 8 launches and 2 pools (26 Dec)"
     },
     {
       "name": "Dagger (DagSwap)",
@@ -156,10 +160,11 @@
       "github": null,
       "x": null,
       "website": "https://daggertrade.com/sphere",
-      "lastVerified": "2026-11-02",
+      "lastVerified": "2026-12-26",
       "desc": "Read-only holder maps for every KCC-20 token: bubbles by share of supply, funding-cluster detection, deployer tags. Free with a Dagger account via /sphere access code. KasStacker lists it as homepage-visited, not independently verified. No separate X account for the name (ships under Dagger).",
-      "board": "listed",
-      "source": "roundup"
+      "board": "review",
+      "source": "roundup",
+      "note": "paused by its team; the page says holder maps are taking a break (26 Dec)"
     },
     {
       "name": "KasWare",
@@ -169,10 +174,11 @@
       "github": "https://github.com/kasware-wallet/kasware-app",
       "x": "https://x.com/KasWare_Wallet",
       "website": "https://www.kasware.xyz",
-      "lastVerified": "2026-11-02",
+      "lastVerified": "2026-12-26",
       "desc": "Wallet with a documented KCC-20 API (signKcc20Deploy, signKcc20Mint, signKcc20Transfer over PSKT). Android v0.5.1 release notes list KRON KCC20 support. kascov names a KasWare vault covenant on mainnet. Docs at docs.kasware.xyz.",
       "board": "listed",
-      "source": "roundup"
+      "source": "roundup",
+      "note": "Android rescue builds on 24 and 25 Dec for people locked out after the 0.4.x to 0.5.x update; do not uninstall the app first"
     },
     {
       "name": "Kaspire",
@@ -195,11 +201,11 @@
       "github": "https://github.com/forbole/kastle",
       "x": "https://x.com/KastleWallet",
       "website": "https://kastle.cc",
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-26",
       "desc": "KCC-20 support is in development: read support was a pull request on Oct 2 and community posts on Nov 1-2 say it is not integrated yet. What is live today is covenant-based dotK name registering and transfers (mobile v1.34.2) and Igra Name Service support. Docs at docs.kastle.cc.",
-      "board": "review",
+      "board": "listed",
       "source": "roundup",
-      "note": "KCC-20 send, receive and swap rolled out 9 Nov (27 Nov roundup)"
+      "note": "KCC-20 send, receive and swap have shipped (extension v2.62.0 on 10 Nov, latest v2.64.2 on 23 Dec)"
     },
     {
       "name": "KCC20 Wallet (Scorpion)",
@@ -260,10 +266,11 @@
       "github": null,
       "x": null,
       "website": "https://kasvio.network",
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-26",
       "desc": "Covenant explorer for the whole Kaspa covenant network (not only KCC-20), live at kasvio.network (also /kcc20). Ecosystem tip that prompted this update says it currently tracks more covenants than any other explorer and includes KCC-20 token-to-token atomic swaps plus other features; HUB21 and Kaspire posts promote swaps (200+ tokens from KaspaRocket and Kasseal), alerts at /kcc20/alerts, and inclusion in Kaspire's mobile dApp browser. Successor path from the outdated kcc20.info indexer per that tip; listed as its own product (ownership not confirmed beyond the upgrade path). No verified X handle or public GitHub found.",
       "board": "listed",
-      "source": "roundup"
+      "source": "roundup",
+      "note": "kcc20.info now forwards to this site (26 Dec)"
     },
     {
       "name": "HUB21 (KasBTC) / kashub.fyi",
@@ -309,9 +316,10 @@
       "github": "https://github.com/kaspanet/rusty-kaspa/pull/1152",
       "x": null,
       "website": null,
-      "lastVerified": "2026-11-06",
+      "lastVerified": "2026-12-26",
       "desc": "Adds an optional --covenant-index and a paginated GetUtxosByCovenantIds RPC so nodes can list all coins of a token. PR by biryukovmaxim opened Oct 16, merged 3 Nov (af6ff23). Still optional --covenant-index, not a required release feature yet, so many wallets and apps still lean on third-party indexers.",
-      "source": "roundup"
+      "source": "roundup",
+      "note": "shipped in the rusty-kaspa v2.3.0 release (16 Dec); still optional, switched on with --utxoindex --covenant-index"
     },
     {
       "name": "Kaspa core (kaspanet)",
@@ -321,9 +329,10 @@
       "github": "https://github.com/kaspanet/rusty-kaspa",
       "x": null,
       "website": "https://kaspa.org",
-      "lastVerified": "2026-11-02",
+      "lastVerified": "2026-12-26",
       "desc": "Consensus layer for all of this: Toccata hard fork (KIP-17 introspection, KIP-20 covenant IDs, ZK verification) active on mainnet since June 30, 2026, Rusty Kaspa v2.1.0, and the kccs repo where KCC-0, KCC-1, KCC-2 and KCC-20 went Final on Oct 21. Specs also at github.com/kaspanet/kccs and kccs.dev.",
-      "source": "roundup"
+      "source": "roundup",
+      "note": "latest release is v2.3.0 (16 Dec), which deprecates the ZK opcode for new scripts; an experimental post-quantum testnet-14 opened 25 Dec"
     },
     {
       "name": "Igra Labs",
@@ -368,11 +377,11 @@
       "category": "Standards / language",
       "github": "https://github.com/kaspanet/silverscript",
       "x": null,
-      "website": "https://docs.kaspa.org/toccata/silverscript",
-      "lastVerified": "2026-11-28",
+      "website": "https://docs.kaspa.org/programmability/silverscript",
+      "lastVerified": "2026-12-26",
       "desc": "CashScript-inspired covenant language and compiler (silverc) in the kaspanet org; experimental. Top contributors on GitHub are someone235, michaelsutton and IzioDev. Docs page on docs.kaspa.org.",
       "source": "roundup",
-      "note": "v1.0.2 tagged 23 Nov — release verified against the repo 2026-11-28; this site’s CI compiles against it daily"
+      "note": "v1.0.3 (19 Dec) is the latest and removes ZK support; this site’s CI compiles against the current code daily"
     },
     {
       "name": "Argent",
@@ -381,10 +390,11 @@
       "category": "Standards / language",
       "github": "https://github.com/argent-lang/argent",
       "x": "https://x.com/michaelsuttonil",
-      "website": "https://docs.kaspa.org/toccata/argent",
-      "lastVerified": "2026-11-02",
+      "website": "https://docs.kaspa.org/programmability/argent",
+      "lastVerified": "2026-12-26",
       "desc": "Actor-based language that compiles to SilverScript for multi-contract Kaspa apps; playground, template and a kcc20-reference repo (Oct 21). Lead committer on GitHub is michaelsutton; the X handle is the author's account as you named it. Experimental.",
-      "source": "roundup"
+      "source": "roundup",
+      "note": "still no tagged release; pinned to Silverscript v1.0.3 since 17 Dec"
     },
     {
       "name": "Kaspa Kii (Impulse, Portrait, WarpCore)",
@@ -470,11 +480,11 @@
       "github": "https://github.com/KasLabDevs/HardKas",
       "x": null,
       "website": null,
-      "lastVerified": "2026-11-27",
+      "lastVerified": "2026-12-26",
       "desc": "Local-first Kaspa L1 and Toccata dev framework: deterministic transaction simulator, replay and a visual IDE that compiles and deploys SilverScript, Hardhat-style. Hardened alpha (v0.13.0-rc.1), MIT, last push around check date. No website or X account found.",
-      "board": "review",
+      "board": "listed",
       "source": "roundup",
-      "note": "v1.0.0 shipped 24 Nov; mainnet support still being done carefully, its own words (27 Nov roundup)"
+      "note": "stable since 1.0.0 (24 Nov), latest 1.0.2 (15 Dec); mainnet is read-only by design"
     },
     {
       "name": "w00c00",
@@ -532,9 +542,10 @@
       "github": "https://github.com/kyle4nia/BitPhoque",
       "x": null,
       "website": null,
-      "lastVerified": "2026-11-02",
+      "lastVerified": "2026-12-26",
       "desc": "Joke fixed-supply token (42,069) built as a covenant-based fungible token on SilverScript, with a sale contract live on TN10 per its repo. A meme token, not a KCC-20 reference build. No website or X account found.",
-      "source": "roundup"
+      "source": "roundup",
+      "note": "its GitHub repository returned not found on 26 Dec"
     },
     {
       "name": "KA$H (KASperience)",
@@ -557,9 +568,10 @@
       "github": null,
       "x": "https://x.com/KaspaDollar",
       "website": "https://kaspadollar.com",
-      "lastVerified": "2026-11-02",
+      "lastVerified": "2026-12-26",
       "desc": "Proposed decentralised dollar led by Alexander Safstrom (author of KIP-16). Fundraiser for 5,000,000 KAS (444,632 raised, 8.8%, when I loaded it) closes Jan 1, 2027 with refunds if unmet; roadmap puts testnet in May and mainnet in September 2027. The site does not say it uses KCC-20 or covenants, so listed as adjacent. No public contracts GitHub found.",
-      "source": "roundup"
+      "source": "roundup",
+      "note": "its site shows the 5,000,000 KAS goal reached: 5,095,506 raised (26 Dec)"
     },
     {
       "name": "KOMarkets",
@@ -581,10 +593,11 @@
       "github": "https://github.com/K100bet/contracts",
       "x": null,
       "website": "https://k100bet.com",
-      "lastVerified": "2026-11-02",
+      "lastVerified": "2026-12-26",
       "desc": "P2P prediction-market trading platform whose bets, payouts, vaults and stakes are enforced by open-source SilverScript contracts (K-Market, K-Position and others; github.com/K100bet/contracts). Its README says they are deployed on Kaspa mainnet; I did not verify that on chain. KasStacker reports the contract syntax no longer parses against silverc v1.0.0. Not KCC-20. No X account found.",
       "board": "review",
-      "source": "roundup"
+      "source": "roundup",
+      "note": "site was unreachable when checked on 26 Dec (Cloudflare tunnel error)"
     },
     {
       "name": "Igra Name Service (INS)",
@@ -606,10 +619,11 @@
       "github": "https://github.com/supertypo/dotk-covenants",
       "x": "https://x.com/dotk_name",
       "website": "https://dotk.name",
-      "lastVerified": "2026-11-02",
+      "lastVerified": "2026-12-26",
       "desc": "Supertypo's .k name registry as covenants: each name is a deed UTXO, with gaps consumed to register so uniqueness is enforced by consensus. Owner schemes follow draft KCC-2. Kastle supports registering and transferring .k names.",
       "board": "listed",
-      "source": "roundup"
+      "source": "roundup",
+      "note": "v1 buying and listing paused while v2 is prepared, according to Kaspire’s 24 Dec release notes"
     },
     {
       "name": "KaChat (.kachat names)",
@@ -696,7 +710,7 @@
       "website": "https://kaspa.vision",
       "desc": "KAS, KRC-20, KCC-20, NFTs and names in one read-only view, with a free tier.",
       "lastVerified": "2026-11-28",
-      "source": "thread-new"
+      "source": "thread"
     },
     {
       "name": "Trestly (kUSDT)",
@@ -708,7 +722,7 @@
       "website": "https://trestly.io",
       "desc": "Brought kUSDT to Kaspa L1 (live since 15 Nov): bridge USDT from Ethereum or BNB, a KAS/kUSDT pool, and card / Apple Pay / Google Pay purchase. No independent audit yet.",
       "lastVerified": "2026-11-28",
-      "source": "thread-new"
+      "source": "thread"
     },
     {
       "name": "Kaspet",
@@ -720,7 +734,7 @@
       "website": "https://kaspet.app",
       "desc": "Pixel pets on Kaspa mainnet (early beta) by Kaspa Kii — each pet is a covenant UTXO you feed on-chain.",
       "lastVerified": "2026-11-28",
-      "source": "thread-new"
+      "source": "thread"
     },
     {
       "name": "KasGate",
@@ -732,7 +746,7 @@
       "website": "https://kasgate.dagvault.io",
       "desc": "Pay-per-call APIs priced in KAS and settled on L1; public testnet is live.",
       "lastVerified": "2026-11-28",
-      "source": "thread-new"
+      "source": "thread"
     },
     {
       "name": "CellCloud + K@sMail (hereisbanana)",
@@ -743,8 +757,9 @@
       "x": "https://x.com/hereisbanana",
       "website": "https://kaspacellcloud.vercel.app",
       "desc": "Decentralised storage/hosting plus an email-style messenger, both on TN10. Experimental; mainnet payments off.",
-      "lastVerified": "2026-11-28",
-      "source": "thread-new"
+      "lastVerified": "2026-12-26",
+      "source": "thread",
+      "note": "its site returned not found on 26 Dec"
     },
     {
       "name": "Kasverse",
@@ -756,7 +771,7 @@
       "website": null,
       "desc": "A shop meant to take KAS for hardware and merch. Coming soon — not live yet.",
       "lastVerified": "2026-11-28",
-      "source": "thread-new"
+      "source": "thread"
     },
     {
       "name": "Kazium",
@@ -768,7 +783,7 @@
       "website": "https://kaspabrowser.xyz",
       "desc": "Open-source Android Kaspa browser; README lists a testnet wallet and KCC-20 support. Latest APK v1.0.1203 (25 Nov).",
       "lastVerified": "2026-11-28",
-      "source": "thread-new"
+      "source": "thread"
     },
     {
       "name": "Kaswin",
@@ -780,7 +795,7 @@
       "website": "https://win.kaspay.top",
       "desc": "On-chain Kaspa raffle on L1 covenants, kUSDT accepted. Unaudited — treat as experimental.",
       "lastVerified": "2026-11-28",
-      "source": "thread-new"
+      "source": "thread"
     },
     {
       "name": "KasMap + MyKAI",
@@ -792,7 +807,7 @@
       "website": "https://kasmap.org",
       "desc": "Live Kaspa merchant & community map, plus MyKAI, a one-click Kaspa node.",
       "lastVerified": "2026-11-28",
-      "source": "thread-new"
+      "source": "thread"
     },
     {
       "name": "Kaspa Kinetic",
@@ -803,8 +818,9 @@
       "x": "https://x.com/KaspaKinetic",
       "website": null,
       "desc": "Open-source Android wallet with a Covenants Hub (seven SilverScript L1 vaults). Public RC v1.0.0-rc1 — pre-release, so TN10 or small amounts only.",
-      "lastVerified": "2026-11-28",
-      "source": "thread-new"
+      "lastVerified": "2026-12-26",
+      "source": "thread",
+      "note": "v1.0.1 (30 Nov) replaces all seven vault templates after a security review; its team asks v1.0.0 vault users to withdraw and recreate them"
     },
     {
       "name": "Plafond",
@@ -815,8 +831,35 @@
       "x": "https://x.com/plafondAi",
       "website": null,
       "desc": "Covenant-enforced spending limits for AI agents on Kaspa L1 — give an agent a budget, not the whole treasury. TN10, not audited, no mainnet yet.",
-      "lastVerified": "2026-11-28",
-      "source": "thread-new"
+      "lastVerified": "2026-12-26",
+      "source": "thread",
+      "note": "v0.11.0 pre-release (7 Dec); still testnet-10 only and not audited"
+    },
+    {
+      "name": "Kozmic Bridge (Kaspero Labs)",
+      "status": "Live",
+      "fit": "Direct",
+      "category": "Bridge / stablecoin",
+      "github": "https://github.com/kasperolabs/kozmic-bridge",
+      "x": "https://x.com/KasperoLabs",
+      "website": null,
+      "lastVerified": "2026-12-26",
+      "desc": "USDC between Ethereum and Kaspa L1 in both directions, checked by zero-knowledge proofs instead of a custodian. Its README says live on mainnet since 16 Nov 2026 and not audited by a paid firm; this site has not verified it on chain.",
+      "source": "thread-new",
+      "note": "its risk notes name RISC Zero zkVM 3.0.4 and Kaspa’s ZK opcode. RISC Zero has since fixed a critical flaw in 3.1.0, and Kaspa has deprecated the opcode. The public repo shows no update since 17 Nov, so ask the team before using it"
+    },
+    {
+      "name": "Kaspa Browser",
+      "status": "Testnet",
+      "fit": "Adjacent",
+      "category": "Other",
+      "github": "https://github.com/kaspabrowser/kaspa-browser",
+      "x": null,
+      "website": null,
+      "lastVerified": "2026-12-26",
+      "desc": "Opens server-free web apps by name: the code is stored on Arweave and each app’s data lives in its own Kaspa lane (KIP-21), checked with lane proofs. Not covenants, so listed as adjacent. Testnet-10 only and unaudited, by its own account.",
+      "source": "thread-new",
+      "note": "suggested by its builder through this site’s public issue flow"
     }
   ]
 }

@@ -35,10 +35,11 @@ const bars = pts.map((p, i) => ({
   x: i * (bw + GAP),
   h: Math.max(p.events > 0 ? 2 : 0, (p.events / maxEvents) * CH),
   events: p.events,
-  date: new Date(p.t).toISOString().slice(5, 10),
+  date: new Date(p.t).toISOString().slice(11, 16),
 }));
 const chainFetched = new Date(chain.generatedAt).toISOString().slice(0, 10);
-const totalWindow = pts.reduce((a, p) => a + p.events, 0);
+const totalWindow = chain.series.total;
+const bucketMin = Math.round(chain.series.bucketSeconds / 60);
 ---
 <Base
   title="State of the stack — KasStacker"
@@ -68,19 +69,19 @@ const totalWindow = pts.reduce((a, p) => a + p.events, 0);
 
       <figure class="chart panel">
         <figcaption>
-          <b>Covenant events, last {pts.length} days</b> — {totalWindow.toLocaleString('en-US')} in the window · fetched {chainFetched}
+          <b>Covenant events, last 24 hours</b> — {totalWindow.toLocaleString('en-US')} in the window · fetched {chainFetched}
         </figcaption>
-        <svg viewBox={`0 0 ${CW} ${CH + 24}`} role="img" aria-label={`Daily covenant events on Kaspa mainnet over the last ${pts.length} days, peaking at ${maxEvents} in a day.`}>
+        <svg viewBox={`0 0 ${CW} ${CH + 24}`} role="img" aria-label={`Covenant events on Kaspa mainnet over the last 24 hours, peaking at ${maxEvents} in ${bucketMin} minutes.`}>
           {bars.map((b) => (
             <rect x={b.x} y={CH - b.h} width={bw} height={b.h} rx="2" class="bar">
-              <title>{b.date}: {b.events} events</title>
+              <title>{b.date} UTC: {b.events} events</title>
             </rect>
           ))}
           <line x1="0" y1={CH + 0.5} x2={CW} y2={CH + 0.5} class="axis" />
           {bars.length > 0 && (
             <>
-              <text x="0" y={CH + 17} class="tick-label">{bars[0].date}</text>
-              <text x={CW} y={CH + 17} text-anchor="end" class="tick-label">{bars[bars.length - 1].date}</text>
+              <text x="0" y={CH + 17} class="tick-label">{bars[0].date} UTC</text>
+              <text x={CW} y={CH + 17} text-anchor="end" class="tick-label">{bars[bars.length - 1].date} UTC</text>
             </>
           )}
         </svg>
@@ -90,7 +91,7 @@ const totalWindow = pts.reduce((a, p) => a + p.events, 0);
         <b>Single-source notice:</b> this page's chain numbers come from the
         <a href="https://kascov.io" rel="noopener">kascov</a> indexer alone since 2026-11-28 —
         kcc20.info's public API, the long-standing second source for the daily agreement check,
-        went dark in late November. The two agreed exactly for as long as both ran. A replacement
+        went dark in late November, and its address now forwards to the Kasvio explorer. The two agreed exactly for as long as both ran. A replacement
         second source will be added when one publishes a feed.
       </p>
 

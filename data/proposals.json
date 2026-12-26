@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-26T04:41:18.633Z",
+  "generatedAt": "2026-12-26T09:58:58.136Z",
   "items": [
     {
       "label": "KCC-12 — common wallet provider API + PSKB",
       "note": "EIP-1193/6963-style; overlaps the separate KIP-12 wallet-discovery effort — convergence is the open question",
       "url": "https://github.com/kaspanet/kccs/pull/24",
       "status": "open",
-      "updated": "2026-11-15T15:32:50Z",
+      "updated": "2026-12-26T09:53:44Z",
       "reviewComments": 47,
-      "commits": 9
+      "commits": 11
     },
     {
       "label": "Reputation, bond and identity registry covenant KCCs",
@@ -36,6 +36,15 @@
       "updated": "2026-10-19T16:10:05Z",
       "reviewComments": 0,
       "commits": 2
+    },
+    {
+      "label": "Deployed Purpose 45 multisig layout",
+      "note": "informational draft: documents the multisig layout the Go wallet and rusty-kaspa already use, so other tools can find and spend those funds",
+      "url": "https://github.com/kaspanet/kccs/pull/43",
+      "status": "open",
+      "updated": "2026-12-11T12:58:59Z",
+      "reviewComments": 0,
+      "commits": 1
     }
   ]
 }
