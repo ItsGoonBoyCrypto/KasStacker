@@ -6,6 +6,18 @@
   },
   "entries": [
     {
+      "name": "DagDex",
+      "status": "Testnet",
+      "fit": "Direct",
+      "category": "DEX / swap venue",
+      "github": null,
+      "x": "https://x.com/Dagger_Trade",
+      "website": "https://testnet.dagdex.org",
+      "lastVerified": "2026-12-26",
+      "desc": "DEX on Kaspa L1 whose pools are covenants written in Argent: swaps, liquidity pools, farms, limit orders and token launches. Testnet-10 only; nine active pools read from the kascov indexer. The test site asks for a password until its public opening, planned for 1 January 2027. Source not public yet.",
+      "source": "thread-new"
+    },
+    {
       "name": "KRON",
       "status": "Live",
       "fit": "Direct",
@@ -855,9 +867,9 @@
       "category": "Other",
       "github": "https://github.com/kaspabrowser/kaspa-browser",
       "x": null,
-      "website": null,
+      "website": "https://kaspabrowser.github.io/kaspa-browser/",
       "lastVerified": "2026-12-26",
-      "desc": "Opens server-free web apps by name: the code is stored on Arweave and each app’s data lives in its own Kaspa lane (KIP-21), checked with lane proofs. Not covenants, so listed as adjacent. Testnet-10 only and unaudited, by its own account.",
+      "desc": "Opens server-free web apps by name: the code is stored on Arweave and each app’s data lives in its own Kaspa lane (KIP-21), checked with lane proofs. Not covenants, so listed as adjacent. Open source (Apache-2.0). Testnet-10 only and unaudited, by its own account.",
       "source": "thread-new",
       "note": "suggested by its builder through this site’s public issue flow"
     }

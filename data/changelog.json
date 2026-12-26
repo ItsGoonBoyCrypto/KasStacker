@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-26",
+    "kind": "ecosystem",
+    "title": "DagDex joins the board as a testnet venue",
+    "body": "DagDex is a DEX on Kaspa L1 whose pools are covenants written in Argent. We listed it on chain evidence: nine pools are active on testnet-10, the busiest with 1,962 events in the kascov indexer. It is testnet only, its source is not public yet, and the test site asks for a password until its public opening, planned for 1 January 2027."
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "site",
+    "title": "The site now runs on Astro 7",
+    "body": "We moved the site’s framework from Astro 5 to Astro 7 and updated the packages behind it, which clears every critical security alert. All 127 pages were compared before and after, and none of the wording changed."
+  },
+  {
+    "date": "2026-12-26",
     "kind": "finding",
     "title": "Do not build new covenants on Kaspa’s ZK opcode",
     "body": "Kaspa’s inline ZK opcode (OpZkPrecompile, KIP-16) is now deprecated. rusty-kaspa v2.3.0, released 16 December, marks it “avoid in new scripts” and removes the ZK toolkit; Silverscript v1.0.3 removes its ZK builtins too. There are two causes. First, RISC Zero disclosed a critical flaw on 11 November, and Kaspa’s built-in RISC Zero STARK check is still unsound because its rules are fixed in consensus. Second, the Ethereum Foundation warned on 6 December that BN254, the curve behind the Groth16 check, should be treated as insecure. The opcode still runs on mainnet so that existing covenants stay spendable. Ordinary KAS and covenants that do not use ZK are not affected, according to the Kaspa docs. If you hold funds in a covenant that relies on a ZK proof, ask its team what they recommend. The docs still listed the Groth16 path as active when we checked; the newer node release deprecates the whole opcode. This site’s ZK wording is corrected in all 12 languages."

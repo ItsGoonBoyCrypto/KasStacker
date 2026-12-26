@@ -536,6 +536,23 @@
         }
       ],
       "note": "listed, not verified — homepage + indexer attribution only; not to be confused with KForge, a different venue by a different team"
+    },
+    {
+      "name": "DagDex",
+      "url": "https://testnet.dagdex.org",
+      "icon": "🗡️",
+      "layer": "Covenants · KCC-20 · Argent",
+      "tagline": "Swaps, pools, farms, limit orders and launches, on testnet",
+      "shows": "A DEX on Kaspa L1 where every pool is a covenant written in Argent. Swap KCC-20 tokens, add liquidity, stake it in farms, place limit orders or launch a token on a curve, signing from your own wallet.",
+      "isNew": true,
+      "checks": [
+        {
+          "type": "onchain",
+          "date": "2026-12-26",
+          "what": "nine pools active on testnet-10, the busiest with 1,962 events, read from the kascov indexer (pool acf08371…35bde)"
+        }
+      ],
+      "note": "testnet-10 only, test coins have no value · the test site asks for a password until its public opening, planned for 1 January 2027 · source not public yet"
     }
   ],
   "explorers": [
