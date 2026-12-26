@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-26T10:07:18.470Z",
+  "generatedAt": "2026-12-26T14:41:10.357Z",
   "items": [
     {
       "label": "KCC-12 — common wallet provider API + PSKB",
       "note": "EIP-1193/6963-style; overlaps the separate KIP-12 wallet-discovery effort — convergence is the open question",
       "url": "https://github.com/kaspanet/kccs/pull/24",
       "status": "open",
-      "updated": "2026-12-26T09:53:44Z",
+      "updated": "2026-12-26T10:14:51Z",
       "reviewComments": 47,
-      "commits": 11
+      "commits": 13
     },
     {
       "label": "Reputation, bond and identity registry covenant KCCs",
