@@ -519,7 +519,7 @@
     },
     {
       "name": "KasForge (PumpForge)",
-      "url": "https://kaspa.pumpforge.tech",
+      "url": "https://kasforge.tech",
       "icon": "🏭",
       "layer": "Covenants · KCC-20",
       "tagline": "PumpForge’s native Kaspa launchpad",
@@ -533,6 +533,11 @@
         {
           "type": "homepage",
           "date": "2026-11-28"
+        },
+        {
+          "type": "homepage",
+          "date": "2027-01-01",
+          "what": "new home kasforge.tech verified live (moved 30 Dec; the old pumpforge address still answers)"
         }
       ],
       "note": "listed, not verified — homepage + indexer attribution only; not to be confused with KForge, a different venue by a different team"

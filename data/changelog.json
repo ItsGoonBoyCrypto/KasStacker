@@ -1,5 +1,11 @@
 [
   {
+    "date": "2027-01-01",
+    "kind": "site",
+    "title": "New Year check: KCC-12 is a numbered Draft; KasForge has a new home",
+    "body": "Two things moved over the holidays. KCC-12 — Browser Wallet Provider API and Discovery, the standard for how web apps find and talk to Kaspa browser wallets, modelled on Ethereum’s EIP-1193/6963 — merged into the KCCs repo on 27 Dec as a numbered Draft, arriving with a full set of conformance vectors (provider discovery, PSKB, message signing and more). The in-flight badge flipped on its own, as built; the standard now walks the same Draft → Last Call → Final road KCC-20 walked. And KasForge, PumpForge’s Kaspa launchpad, moved to its own domain — kasforge.tech, verified live 1 Jan — so its cards here now point there. Everything else checked out: the chain feed is fresh (194,157 covenants, 27,919 live states, 635 tokens indexed), Silverscript v1.0.3 and the ZK deprecation were already covered in the December sweep, and kcc20.info’s API remains dark."
+  },
+  {
     "date": "2026-12-26",
     "kind": "ecosystem",
     "title": "DagDex joins the board as a testnet venue",
