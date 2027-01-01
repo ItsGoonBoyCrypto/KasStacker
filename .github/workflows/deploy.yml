@@ -34,6 +34,12 @@ jobs:
           chmod 600 ~/.ssh/id_ed25519
           ssh-keyscan -H 178.105.167.184 >> ~/.ssh/known_hosts
           rsync -az --delete --chmod=D755,F644 dist/ kasstacker@178.105.167.184:/var/www/kasstacker/
+      # New home (1 Jan 2027). Both servers get every update until DNS has moved, then
+      # the step above goes. Here the key is upload-only (rrsync), so "/" is the web root.
+      - name: Deploy to new server
+        run: |
+          echo '91.99.27.76 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJfnSpoEVWKpRQHL53ckkgHAHAYE1UdJ/jzrSSKQHPBX' >> ~/.ssh/known_hosts
+          rsync -az --delete --chmod=D755,F644 dist/ kasstacker@91.99.27.76:/
 
   # Informational: fails visibly if perf/a11y drop below 0.95, but never blocks the deploy job.
   lighthouse:
