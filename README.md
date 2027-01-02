@@ -36,13 +36,13 @@ pnpm build      # static build to dist/
 
 ## Deploy
 
-Hosted on the Hetzner box at 178.105.167.184 (same server as dagmate.org), nginx vhost
-`deploy/nginx-kasstacker.conf` serving `/var/www/kasstacker`. Deploys run as the restricted
-`kasstacker` user, which owns only that directory — never root.
+Hosted on the server at 91.99.27.76 (moved there 2 January 2027). Caddy serves
+`/var/www/kasstacker`; its site block is in `deploy/caddy-kasstacker.conf`. Deploys run as
+the restricted `kasstacker` user, whose key can only upload into that directory.
 
 - **CI:** every push to `main` builds and rsyncs `dist/` (needs repo secret
-  `KASSTACKER_DEPLOY_KEY` — the private half of the key in the server's
+  `KASSTACKER_DEPLOY_KEY`, the private half of the key in the server's
   `/home/kasstacker/.ssh/authorized_keys`).
-- **Manual:** `deploy/deploy.sh` does the same from a dev machine.
+- **Manual:** `deploy/deploy.sh` does the same from a dev machine (`--dry-run` to look first).
 - `refresh-status.yml` re-fetches repo status daily at 06:00 UTC and redeploys when it changed.
-- TLS: `certbot --nginx -d kasstacker.org -d www.kasstacker.org` once DNS points at the box.
+- TLS: Caddy gets and renews the certificate by itself.
